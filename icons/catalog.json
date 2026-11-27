@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "version": "0.1.0-draft.0",
-  "revision": "6c6f1a1414cbbcc9+design-a3ecb0ce4f150a85+review-1794144602741+provenance-target-original-20261113+original-apache-20261113+camera-provenance-20261113+game-redraws-20261113+camera-outline-20261113+lights-game-apache-20261113+game-assets-20261113+power-quantum-20261113+flight-defense-20261113+target-turret-provenance-20261113+shields-provenance-20261114+mdi-apache-notices-20261114+public-copy-20261114+mdi-attribution-zh-labels-20261114+provenance-reviewed-20261120",
+  "schemaVersion": 2,
+  "version": "0.1.1",
+  "revision": "rev-6ca8cb3119017472",
   "packageName": "@grakepch/scmdi",
   "import": {
     "repository": "https://github.com/GrakePch/fsd-keybinding-visualizer",
@@ -11,7 +11,6 @@
   },
   "icons": [
     {
-      "id": "icon-0141",
       "exportName": "scmdiShip",
       "exportAliases": [],
       "name": "ship",
@@ -61,7 +60,6 @@
       ]
     },
     {
-      "id": "icon-0001",
       "exportName": "scmdiSeatExitEmergency",
       "exportAliases": [],
       "name": "seat-exit-emergency",
@@ -115,7 +113,6 @@
       ]
     },
     {
-      "id": "icon-0002",
       "exportName": "scmdiSeatEject",
       "exportAliases": [],
       "name": "seat-eject",
@@ -164,7 +161,6 @@
       ]
     },
     {
-      "id": "icon-0003",
       "exportName": "scmdiShipLookBehind",
       "exportAliases": [],
       "name": "ship-look-behind",
@@ -218,7 +214,6 @@
       ]
     },
     {
-      "id": "icon-0004",
       "exportName": "scmdiQuantumTravelToggle",
       "exportAliases": [],
       "name": "quantum-travel-toggle",
@@ -272,7 +267,6 @@
       ]
     },
     {
-      "id": "icon-0005",
       "exportName": "scmdiQuantumTravel",
       "exportAliases": [],
       "name": "quantum-travel",
@@ -326,7 +320,6 @@
       ]
     },
     {
-      "id": "icon-0006",
       "exportName": "scmdiTurret1",
       "exportAliases": [],
       "name": "turret1",
@@ -381,7 +374,6 @@
       ]
     },
     {
-      "id": "icon-0007",
       "exportName": "scmdiTurret2",
       "exportAliases": [],
       "name": "turret2",
@@ -436,7 +428,6 @@
       ]
     },
     {
-      "id": "icon-0008",
       "exportName": "scmdiTurret3",
       "exportAliases": [],
       "name": "turret3",
@@ -491,7 +482,6 @@
       ]
     },
     {
-      "id": "icon-0009",
       "exportName": "scmdiCoolerPowerUp",
       "exportAliases": [],
       "name": "cooler-power-up",
@@ -545,7 +535,6 @@
       ]
     },
     {
-      "id": "icon-0010",
       "exportName": "scmdiCoolerPowerDown",
       "exportAliases": [],
       "name": "cooler-power-down",
@@ -599,7 +588,6 @@
       ]
     },
     {
-      "id": "icon-0011",
       "exportName": "scmdiShipReady",
       "exportAliases": [],
       "name": "ship-ready",
@@ -657,7 +645,6 @@
       ]
     },
     {
-      "id": "icon-0012",
       "exportName": "scmdiShipLockToggle",
       "exportAliases": [],
       "name": "ship-lock-toggle",
@@ -711,7 +698,6 @@
       ]
     },
     {
-      "id": "icon-0013",
       "exportName": "scmdiShipLock",
       "exportAliases": [],
       "name": "ship-lock",
@@ -765,7 +751,6 @@
       ]
     },
     {
-      "id": "icon-0014",
       "exportName": "scmdiShipUnlock",
       "exportAliases": [],
       "name": "ship-unlock",
@@ -819,7 +804,6 @@
       ]
     },
     {
-      "id": "icon-0015",
       "exportName": "scmdiCameraCycle",
       "exportAliases": [],
       "name": "camera-cycle",
@@ -886,7 +870,6 @@
       ]
     },
     {
-      "id": "icon-0016",
       "exportName": "scmdiFreeLook",
       "exportAliases": [],
       "name": "free-look",
@@ -959,7 +942,6 @@
       }
     },
     {
-      "id": "icon-0017",
       "exportName": "scmdiRollLeft",
       "exportAliases": [],
       "name": "roll-left",
@@ -1006,7 +988,6 @@
       ]
     },
     {
-      "id": "icon-0018",
       "exportName": "scmdiRollRight",
       "exportAliases": [],
       "name": "roll-right",
@@ -1053,7 +1034,6 @@
       ]
     },
     {
-      "id": "icon-0019",
       "exportName": "scmdiStrafeLeft",
       "exportAliases": [],
       "name": "strafe-left",
@@ -1100,7 +1080,6 @@
       ]
     },
     {
-      "id": "icon-0020",
       "exportName": "scmdiStrafeRight",
       "exportAliases": [],
       "name": "strafe-right",
@@ -1147,7 +1126,6 @@
       ]
     },
     {
-      "id": "icon-0021",
       "exportName": "scmdiStrafeForward",
       "exportAliases": [],
       "name": "strafe-forward",
@@ -1194,7 +1172,6 @@
       ]
     },
     {
-      "id": "icon-0022",
       "exportName": "scmdiStrafeBack",
       "exportAliases": [],
       "name": "strafe-back",
@@ -1241,7 +1218,6 @@
       ]
     },
     {
-      "id": "icon-0025",
       "exportName": "scmdiDecouple",
       "exportAliases": [],
       "name": "decouple",
@@ -1296,7 +1272,6 @@
       ]
     },
     {
-      "id": "icon-0026",
       "exportName": "scmdiAfterburner",
       "exportAliases": [],
       "name": "afterburner",
@@ -1342,7 +1317,6 @@
       ]
     },
     {
-      "id": "icon-0027",
       "exportName": "scmdiBrake",
       "exportAliases": [],
       "name": "brake",
@@ -1434,7 +1408,6 @@
       }
     },
     {
-      "id": "icon-0028",
       "exportName": "scmdiTarget1",
       "exportAliases": [],
       "name": "target1",
@@ -1486,7 +1459,6 @@
       ]
     },
     {
-      "id": "icon-0029",
       "exportName": "scmdiTarget2",
       "exportAliases": [],
       "name": "target2",
@@ -1538,7 +1510,6 @@
       ]
     },
     {
-      "id": "icon-0030",
       "exportName": "scmdiTarget3",
       "exportAliases": [],
       "name": "target3",
@@ -1590,7 +1561,6 @@
       ]
     },
     {
-      "id": "icon-0031",
       "exportName": "scmdiTargetUnderReticle",
       "exportAliases": [],
       "name": "target-under-reticle",
@@ -1638,7 +1608,6 @@
       ]
     },
     {
-      "id": "icon-0032",
       "exportName": "scmdiTargetCycleInViewBack",
       "exportAliases": [],
       "name": "target-cycle-in-view-back",
@@ -1697,7 +1666,6 @@
       ]
     },
     {
-      "id": "icon-0033",
       "exportName": "scmdiTargetCycleInViewForward",
       "exportAliases": [],
       "name": "target-cycle-in-view-forward",
@@ -1756,7 +1724,6 @@
       ]
     },
     {
-      "id": "icon-0034",
       "exportName": "scmdiTargetCycleInViewReset",
       "exportAliases": [],
       "name": "target-cycle-in-view-reset",
@@ -1815,7 +1782,6 @@
       ]
     },
     {
-      "id": "icon-0035",
       "exportName": "scmdiTargetCyclePinnedBack",
       "exportAliases": [],
       "name": "target-cycle-pinned-back",
@@ -1864,7 +1830,6 @@
       ]
     },
     {
-      "id": "icon-0036",
       "exportName": "scmdiTargetCyclePinnedForward",
       "exportAliases": [],
       "name": "target-cycle-pinned-forward",
@@ -1913,7 +1878,6 @@
       ]
     },
     {
-      "id": "icon-0037",
       "exportName": "scmdiTargetCyclePinnedReset",
       "exportAliases": [],
       "name": "target-cycle-pinned-reset",
@@ -1962,7 +1926,6 @@
       ]
     },
     {
-      "id": "icon-0038",
       "exportName": "scmdiTargetCycleAttackerBack",
       "exportAliases": [],
       "name": "target-cycle-attacker-back",
@@ -2011,7 +1974,6 @@
       ]
     },
     {
-      "id": "icon-0039",
       "exportName": "scmdiTargetCycleAttackerForward",
       "exportAliases": [],
       "name": "target-cycle-attacker-forward",
@@ -2060,7 +2022,6 @@
       ]
     },
     {
-      "id": "icon-0040",
       "exportName": "scmdiTargetCycleAttackerReset",
       "exportAliases": [],
       "name": "target-cycle-attacker-reset",
@@ -2109,7 +2070,6 @@
       ]
     },
     {
-      "id": "icon-0041",
       "exportName": "scmdiTargetCycleHostileBack",
       "exportAliases": [],
       "name": "target-cycle-hostile-back",
@@ -2158,7 +2118,6 @@
       ]
     },
     {
-      "id": "icon-0042",
       "exportName": "scmdiTargetCycleHostileForward",
       "exportAliases": [],
       "name": "target-cycle-hostile-forward",
@@ -2207,7 +2166,6 @@
       ]
     },
     {
-      "id": "icon-0043",
       "exportName": "scmdiTargetCycleHostileReset",
       "exportAliases": [],
       "name": "target-cycle-hostile-reset",
@@ -2256,7 +2214,6 @@
       ]
     },
     {
-      "id": "icon-0044",
       "exportName": "scmdiTargetCycleFriendlyBack",
       "exportAliases": [],
       "name": "target-cycle-friendly-back",
@@ -2305,7 +2262,6 @@
       ]
     },
     {
-      "id": "icon-0045",
       "exportName": "scmdiTargetCycleFriendlyForward",
       "exportAliases": [],
       "name": "target-cycle-friendly-forward",
@@ -2354,7 +2310,6 @@
       ]
     },
     {
-      "id": "icon-0046",
       "exportName": "scmdiTargetCycleFriendlyReset",
       "exportAliases": [],
       "name": "target-cycle-friendly-reset",
@@ -2403,7 +2358,6 @@
       ]
     },
     {
-      "id": "icon-0047",
       "exportName": "scmdiTargetCycleAllBack",
       "exportAliases": [],
       "name": "target-cycle-all-back",
@@ -2452,7 +2406,6 @@
       ]
     },
     {
-      "id": "icon-0048",
       "exportName": "scmdiTargetCycleAllForward",
       "exportAliases": [],
       "name": "target-cycle-all-forward",
@@ -2501,7 +2454,6 @@
       ]
     },
     {
-      "id": "icon-0049",
       "exportName": "scmdiTargetCycleAllReset",
       "exportAliases": [],
       "name": "target-cycle-all-reset",
@@ -2550,7 +2502,6 @@
       ]
     },
     {
-      "id": "icon-0050",
       "exportName": "scmdiTargetCycleSubitemBack",
       "exportAliases": [],
       "name": "target-cycle-subitem-back",
@@ -2599,7 +2550,6 @@
       ]
     },
     {
-      "id": "icon-0051",
       "exportName": "scmdiTargetCycleSubitemForward",
       "exportAliases": [],
       "name": "target-cycle-subitem-forward",
@@ -2648,7 +2598,6 @@
       ]
     },
     {
-      "id": "icon-0052",
       "exportName": "scmdiTargetCycleSubitemReset",
       "exportAliases": [],
       "name": "target-cycle-subitem-reset",
@@ -2697,7 +2646,6 @@
       ]
     },
     {
-      "id": "icon-0053",
       "exportName": "scmdiShipDecoy",
       "exportAliases": [],
       "name": "ship-decoy",
@@ -2752,7 +2700,6 @@
       ]
     },
     {
-      "id": "icon-0054",
       "exportName": "scmdiShipDecoyIncrease",
       "exportAliases": [],
       "name": "ship-decoy-increase",
@@ -2808,7 +2755,6 @@
       ]
     },
     {
-      "id": "icon-0055",
       "exportName": "scmdiShipDecoyDecrease",
       "exportAliases": [],
       "name": "ship-decoy-decrease",
@@ -2864,7 +2810,6 @@
       ]
     },
     {
-      "id": "icon-0056",
       "exportName": "scmdiShipDecoyMultipleEmergency",
       "exportAliases": [],
       "name": "ship-decoy-multiple-emergency",
@@ -2920,7 +2865,6 @@
       ]
     },
     {
-      "id": "icon-0057",
       "exportName": "scmdiShipNoiseField",
       "exportAliases": [],
       "name": "ship-noise-field",
@@ -2975,7 +2919,6 @@
       ]
     },
     {
-      "id": "icon-0058",
       "exportName": "scmdiShieldRaiseLevelForward",
       "exportAliases": [],
       "name": "shield-raise-level-forward",
@@ -3028,7 +2971,6 @@
       ]
     },
     {
-      "id": "icon-0059",
       "exportName": "scmdiShieldRaiseLevelBack",
       "exportAliases": [],
       "name": "shield-raise-level-back",
@@ -3081,7 +3023,6 @@
       ]
     },
     {
-      "id": "icon-0060",
       "exportName": "scmdiShieldRaiseLevelLeft",
       "exportAliases": [],
       "name": "shield-raise-level-left",
@@ -3134,7 +3075,6 @@
       ]
     },
     {
-      "id": "icon-0061",
       "exportName": "scmdiShieldRaiseLevelRight",
       "exportAliases": [],
       "name": "shield-raise-level-right",
@@ -3187,7 +3127,6 @@
       ]
     },
     {
-      "id": "icon-0062",
       "exportName": "scmdiShieldRaiseLevelUp",
       "exportAliases": [],
       "name": "shield-raise-level-up",
@@ -3240,7 +3179,6 @@
       ]
     },
     {
-      "id": "icon-0063",
       "exportName": "scmdiShieldRaiseLevelDown",
       "exportAliases": [],
       "name": "shield-raise-level-down",
@@ -3293,7 +3231,6 @@
       ]
     },
     {
-      "id": "icon-0064",
       "exportName": "scmdiShieldLevelReset",
       "exportAliases": [],
       "name": "shield-level-reset",
@@ -3347,7 +3284,6 @@
       ]
     },
     {
-      "id": "icon-0065",
       "exportName": "scmdiPowerPlantToggle",
       "exportAliases": [],
       "name": "power-plant-toggle",
@@ -3400,7 +3336,6 @@
       ]
     },
     {
-      "id": "icon-0066",
       "exportName": "scmdiPowerPlant",
       "exportAliases": [],
       "name": "power-plant",
@@ -3461,7 +3396,6 @@
       ]
     },
     {
-      "id": "icon-0067",
       "exportName": "scmdiPowerPlantOff",
       "exportAliases": [],
       "name": "power-plant-off",
@@ -3515,7 +3449,6 @@
       ]
     },
     {
-      "id": "icon-0068",
       "exportName": "scmdiThrustersToggle",
       "exportAliases": [],
       "name": "thrusters-toggle",
@@ -3569,7 +3502,6 @@
       ]
     },
     {
-      "id": "icon-0069",
       "exportName": "scmdiThrusters",
       "exportAliases": [],
       "name": "thrusters",
@@ -3624,7 +3556,6 @@
       ]
     },
     {
-      "id": "icon-0070",
       "exportName": "scmdiThrustersOff",
       "exportAliases": [],
       "name": "thrusters-off",
@@ -3679,7 +3610,6 @@
       ]
     },
     {
-      "id": "icon-0071",
       "exportName": "scmdiShieldsToggle",
       "exportAliases": [],
       "name": "shields-toggle",
@@ -3733,7 +3663,6 @@
       ]
     },
     {
-      "id": "icon-0072",
       "exportName": "scmdiShields",
       "exportAliases": [],
       "name": "shields",
@@ -3787,7 +3716,6 @@
       ]
     },
     {
-      "id": "icon-0073",
       "exportName": "scmdiShieldsOff",
       "exportAliases": [],
       "name": "shields-off",
@@ -3842,7 +3770,6 @@
       ]
     },
     {
-      "id": "icon-0074",
       "exportName": "scmdiWeaponsToggle",
       "exportAliases": [],
       "name": "weapons-toggle",
@@ -3896,7 +3823,6 @@
       ]
     },
     {
-      "id": "icon-0075",
       "exportName": "scmdiWeapons",
       "exportAliases": [],
       "name": "weapons",
@@ -3951,7 +3877,6 @@
       ]
     },
     {
-      "id": "icon-0076",
       "exportName": "scmdiWeaponsOff",
       "exportAliases": [],
       "name": "weapons-off",
@@ -4006,7 +3931,6 @@
       ]
     },
     {
-      "id": "icon-0077",
       "exportName": "scmdiPowerPlantPowerDown",
       "exportAliases": [],
       "name": "power-plant-power-down",
@@ -4060,7 +3984,6 @@
       ]
     },
     {
-      "id": "icon-0078",
       "exportName": "scmdiPowerPlantPowerMin",
       "exportAliases": [],
       "name": "power-plant-power-min",
@@ -4114,7 +4037,6 @@
       ]
     },
     {
-      "id": "icon-0079",
       "exportName": "scmdiPowerPlantPowerUp",
       "exportAliases": [],
       "name": "power-plant-power-up",
@@ -4168,7 +4090,6 @@
       ]
     },
     {
-      "id": "icon-0080",
       "exportName": "scmdiPowerPlantPowerMax",
       "exportAliases": [],
       "name": "power-plant-power-max",
@@ -4222,7 +4143,6 @@
       ]
     },
     {
-      "id": "icon-0081",
       "exportName": "scmdiThrustersPowerUp",
       "exportAliases": [],
       "name": "thrusters-power-up",
@@ -4277,7 +4197,6 @@
       ]
     },
     {
-      "id": "icon-0082",
       "exportName": "scmdiThrustersPowerDown",
       "exportAliases": [],
       "name": "thrusters-power-down",
@@ -4332,7 +4251,6 @@
       ]
     },
     {
-      "id": "icon-0083",
       "exportName": "scmdiThrustersPowerMax",
       "exportAliases": [],
       "name": "thrusters-power-max",
@@ -4387,7 +4305,6 @@
       ]
     },
     {
-      "id": "icon-0084",
       "exportName": "scmdiThrustersPowerMin",
       "exportAliases": [],
       "name": "thrusters-power-min",
@@ -4442,7 +4359,6 @@
       ]
     },
     {
-      "id": "icon-0085",
       "exportName": "scmdiShieldsPowerUp",
       "exportAliases": [],
       "name": "shields-power-up",
@@ -4497,7 +4413,6 @@
       ]
     },
     {
-      "id": "icon-0086",
       "exportName": "scmdiShieldsPowerDown",
       "exportAliases": [],
       "name": "shields-power-down",
@@ -4552,7 +4467,6 @@
       ]
     },
     {
-      "id": "icon-0087",
       "exportName": "scmdiShieldsPowerMax",
       "exportAliases": [],
       "name": "shields-power-max",
@@ -4607,7 +4521,6 @@
       ]
     },
     {
-      "id": "icon-0088",
       "exportName": "scmdiShieldsPowerMin",
       "exportAliases": [],
       "name": "shields-power-min",
@@ -4662,7 +4575,6 @@
       ]
     },
     {
-      "id": "icon-0089",
       "exportName": "scmdiWeaponsPowerUp",
       "exportAliases": [],
       "name": "weapons-power-up",
@@ -4717,7 +4629,6 @@
       ]
     },
     {
-      "id": "icon-0090",
       "exportName": "scmdiWeaponsPowerDown",
       "exportAliases": [],
       "name": "weapons-power-down",
@@ -4772,7 +4683,6 @@
       ]
     },
     {
-      "id": "icon-0091",
       "exportName": "scmdiWeaponsPowerMax",
       "exportAliases": [],
       "name": "weapons-power-max",
@@ -4827,7 +4737,6 @@
       ]
     },
     {
-      "id": "icon-0092",
       "exportName": "scmdiWeaponsPowerMin",
       "exportAliases": [],
       "name": "weapons-power-min",
@@ -4882,7 +4791,6 @@
       ]
     },
     {
-      "id": "icon-0093",
       "exportName": "scmdiPowerPlantReset",
       "exportAliases": [],
       "name": "power-plant-reset",
@@ -4936,7 +4844,6 @@
       ]
     },
     {
-      "id": "icon-0094",
       "exportName": "scmdiMobiGlas",
       "exportAliases": [],
       "name": "mobi-glas",
@@ -4986,7 +4893,6 @@
       ]
     },
     {
-      "id": "icon-0095",
       "exportName": "scmdiStarmap",
       "exportAliases": [],
       "name": "starmap",
@@ -5032,7 +4938,6 @@
       }
     },
     {
-      "id": "icon-0096",
       "exportName": "scmdiLightsToggle",
       "exportAliases": [],
       "name": "lights-toggle",
@@ -5088,7 +4993,6 @@
       ]
     },
     {
-      "id": "icon-0097",
       "exportName": "scmdiLights",
       "exportAliases": [],
       "name": "lights",
@@ -5145,7 +5049,6 @@
       ]
     },
     {
-      "id": "icon-0098",
       "exportName": "scmdiLightsOff",
       "exportAliases": [],
       "name": "lights-off",
@@ -5201,7 +5104,6 @@
       ]
     },
     {
-      "id": "icon-0099",
       "exportName": "scmdiStopwatchReset",
       "exportAliases": [],
       "name": "stopwatch-reset",
@@ -5255,7 +5157,6 @@
       ]
     },
     {
-      "id": "icon-0100",
       "exportName": "scmdiStopwatchStartPause",
       "exportAliases": [],
       "name": "stopwatch-start-pause",
@@ -5311,7 +5212,6 @@
       ]
     },
     {
-      "id": "icon-0105",
       "exportName": "scmdiHorn",
       "exportAliases": [],
       "name": "horn",
@@ -5356,7 +5256,6 @@
       ]
     },
     {
-      "id": "icon-0107",
       "exportName": "scmdiBrakeHold",
       "exportAliases": [],
       "name": "brake-hold",
@@ -5410,7 +5309,6 @@
       }
     },
     {
-      "id": "icon-0108",
       "exportName": "scmdiSeatExit",
       "exportAliases": [],
       "name": "seat-exit",
@@ -5457,7 +5355,6 @@
       ]
     },
     {
-      "id": "icon-0109",
       "exportName": "scmdiCameraMove",
       "exportAliases": [],
       "name": "camera-move",
@@ -5516,7 +5413,6 @@
       ]
     },
     {
-      "id": "icon-0110",
       "exportName": "scmdiCameraOrbitControl",
       "exportAliases": [],
       "name": "camera-orbit-control",
@@ -5575,7 +5471,6 @@
       ]
     },
     {
-      "id": "icon-0111",
       "exportName": "scmdiCameraSaveView1",
       "exportAliases": [],
       "name": "camera-save-view1",
@@ -5631,7 +5526,6 @@
       ]
     },
     {
-      "id": "icon-0112",
       "exportName": "scmdiCameraSaveView2",
       "exportAliases": [],
       "name": "camera-save-view2",
@@ -5687,7 +5581,6 @@
       ]
     },
     {
-      "id": "icon-0113",
       "exportName": "scmdiCameraSaveView3",
       "exportAliases": [],
       "name": "camera-save-view3",
@@ -5743,7 +5636,6 @@
       ]
     },
     {
-      "id": "icon-0114",
       "exportName": "scmdiCameraSaveView4",
       "exportAliases": [],
       "name": "camera-save-view4",
@@ -5799,7 +5691,6 @@
       ]
     },
     {
-      "id": "icon-0115",
       "exportName": "scmdiCameraSaveView5",
       "exportAliases": [],
       "name": "camera-save-view5",
@@ -5855,7 +5746,6 @@
       ]
     },
     {
-      "id": "icon-0116",
       "exportName": "scmdiCameraSaveView6",
       "exportAliases": [],
       "name": "camera-save-view6",
@@ -5911,7 +5801,6 @@
       ]
     },
     {
-      "id": "icon-0117",
       "exportName": "scmdiCameraSaveView7",
       "exportAliases": [],
       "name": "camera-save-view7",
@@ -5967,7 +5856,6 @@
       ]
     },
     {
-      "id": "icon-0118",
       "exportName": "scmdiCameraSaveView8",
       "exportAliases": [],
       "name": "camera-save-view8",
@@ -6023,7 +5911,6 @@
       ]
     },
     {
-      "id": "icon-0119",
       "exportName": "scmdiCameraSaveView9",
       "exportAliases": [],
       "name": "camera-save-view9",
@@ -6079,7 +5966,6 @@
       ]
     },
     {
-      "id": "icon-0120",
       "exportName": "scmdiCameraLoadView1",
       "exportAliases": [],
       "name": "camera-load-view1",
@@ -6135,7 +6021,6 @@
       ]
     },
     {
-      "id": "icon-0121",
       "exportName": "scmdiCameraLoadView2",
       "exportAliases": [],
       "name": "camera-load-view2",
@@ -6191,7 +6076,6 @@
       ]
     },
     {
-      "id": "icon-0122",
       "exportName": "scmdiCameraLoadView3",
       "exportAliases": [],
       "name": "camera-load-view3",
@@ -6247,7 +6131,6 @@
       ]
     },
     {
-      "id": "icon-0123",
       "exportName": "scmdiCameraLoadView4",
       "exportAliases": [],
       "name": "camera-load-view4",
@@ -6303,7 +6186,6 @@
       ]
     },
     {
-      "id": "icon-0124",
       "exportName": "scmdiCameraLoadView5",
       "exportAliases": [],
       "name": "camera-load-view5",
@@ -6359,7 +6241,6 @@
       ]
     },
     {
-      "id": "icon-0125",
       "exportName": "scmdiCameraLoadView6",
       "exportAliases": [],
       "name": "camera-load-view6",
@@ -6415,7 +6296,6 @@
       ]
     },
     {
-      "id": "icon-0126",
       "exportName": "scmdiCameraLoadView7",
       "exportAliases": [],
       "name": "camera-load-view7",
@@ -6471,7 +6351,6 @@
       ]
     },
     {
-      "id": "icon-0127",
       "exportName": "scmdiCameraLoadView8",
       "exportAliases": [],
       "name": "camera-load-view8",
@@ -6527,7 +6406,6 @@
       ]
     },
     {
-      "id": "icon-0128",
       "exportName": "scmdiCameraLoadView9",
       "exportAliases": [],
       "name": "camera-load-view9",
@@ -6583,7 +6461,6 @@
       ]
     },
     {
-      "id": "icon-0129",
       "exportName": "scmdiCameraSaveRemove",
       "exportAliases": [],
       "name": "camera-save-remove",
@@ -6629,7 +6506,6 @@
       }
     },
     {
-      "id": "icon-0130",
       "exportName": "scmdiCameraMoveRight",
       "exportAliases": [],
       "name": "camera-move-right",
@@ -6680,7 +6556,6 @@
       ]
     },
     {
-      "id": "icon-0131",
       "exportName": "scmdiCameraMoveLeft",
       "exportAliases": [],
       "name": "camera-move-left",
@@ -6731,7 +6606,6 @@
       ]
     },
     {
-      "id": "icon-0134",
       "exportName": "scmdiCameraMoveUp",
       "exportAliases": [],
       "name": "camera-move-up",
@@ -6782,7 +6656,6 @@
       ]
     },
     {
-      "id": "icon-0135",
       "exportName": "scmdiCameraMoveDown",
       "exportAliases": [],
       "name": "camera-move-down",
@@ -6833,7 +6706,6 @@
       ]
     },
     {
-      "id": "icon-0136",
       "exportName": "scmdiCameraFovWide",
       "exportAliases": [],
       "name": "camera-fov-wide",
@@ -6882,7 +6754,6 @@
       ]
     },
     {
-      "id": "icon-0137",
       "exportName": "scmdiCameraFovNarrow",
       "exportAliases": [],
       "name": "camera-fov-narrow",
@@ -6931,7 +6802,6 @@
       ]
     },
     {
-      "id": "icon-0138",
       "exportName": "scmdiCameraFStopSmall",
       "exportAliases": [],
       "name": "camera-fstop-small",
@@ -6980,7 +6850,6 @@
       ]
     },
     {
-      "id": "icon-0139",
       "exportName": "scmdiCameraFStopLarge",
       "exportAliases": [],
       "name": "camera-fstop-large",
@@ -7029,7 +6898,6 @@
       ]
     },
     {
-      "id": "icon-0140",
       "exportName": "scmdiCameraReset",
       "exportAliases": [],
       "name": "camera-reset",
@@ -7087,7 +6955,6 @@
       ]
     },
     {
-      "id": "icon-0142",
       "exportName": "scmdiBomb",
       "exportAliases": [],
       "name": "bomb",
@@ -7118,7 +6985,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/bomb.svg",
         "sha256": "02aeae57c96eba12a4c784c162af7c6fd04c96485854c6ded2d095c36fff0ca3"
       },
       "designSources": [
@@ -7130,7 +6996,6 @@
       ]
     },
     {
-      "id": "icon-0143",
       "exportName": "scmdiCameraMoveBackward",
       "exportAliases": [],
       "name": "camera-move-backward",
@@ -7175,7 +7040,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/camera_move_backward.svg",
         "sha256": "3c97d37668fb424b52cbde0db1b09497b3862d0950a95bdca91e239301cdebc3"
       },
       "designSources": [
@@ -7187,7 +7051,6 @@
       ]
     },
     {
-      "id": "icon-0144",
       "exportName": "scmdiCameraMoveForward",
       "exportAliases": [],
       "name": "camera-move-forward",
@@ -7232,7 +7095,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/camera_move_forward.svg",
         "sha256": "8b1b223eec5250818bec64acaf49f0391cbc8912b7622323ea2421d953d77ccd"
       },
       "designSources": [
@@ -7244,7 +7106,6 @@
       ]
     },
     {
-      "id": "icon-0145",
       "exportName": "scmdiConsumable",
       "exportAliases": [],
       "name": "consumable",
@@ -7275,7 +7136,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/consumable.svg",
         "sha256": "38c4bf0d8e5e2ac12afc68edfeea72dc538a25fec429d9e85545bb96bba05b98"
       },
       "designSources": [
@@ -7287,7 +7147,6 @@
       ]
     },
     {
-      "id": "icon-0146",
       "exportName": "scmdiCooler",
       "exportAliases": [],
       "name": "cooler",
@@ -7318,7 +7177,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/cooler.svg",
         "sha256": "8ab4fa2be0815832450ca76948f49c7b91f3ac680764a34527215ad8f0756424",
         "modified": true,
         "reference": "Star Citizen in-game assets",
@@ -7334,7 +7192,6 @@
       ]
     },
     {
-      "id": "icon-0147",
       "exportName": "scmdiShipDecoyMultiple",
       "exportAliases": [],
       "name": "ship-decoy-multiple",
@@ -7372,7 +7229,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/countermeasure_decoy_set_multiple.svg",
         "sha256": "b47c2cc3222e1650705ab1cec2fb24bc6fb080044bb5634bf422a32003b415ec",
         "modified": true,
         "adaptation": "processed",
@@ -7388,7 +7244,6 @@
       ]
     },
     {
-      "id": "icon-0148",
       "exportName": "scmdiLandingGearDown",
       "exportAliases": [],
       "name": "landing-gear-down",
@@ -7423,7 +7278,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/landing_gear_down.svg",
         "sha256": "53c338c84b36c51ce2f79daf275a2d2c86d31e20b1567c25236a300af3858d42",
         "modified": true,
         "reference": "Star Citizen in-game assets",
@@ -7439,7 +7293,6 @@
       ]
     },
     {
-      "id": "icon-0149",
       "exportName": "scmdiLandingGearUp",
       "exportAliases": [],
       "name": "landing-gear-up",
@@ -7474,7 +7327,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/landing_gear_up.svg",
         "sha256": "a7900f068fa650ddea0f66b8593915e8aaf93f179eed8f827208480134bc3660",
         "modified": true,
         "reference": "Star Citizen in-game assets",
@@ -7490,7 +7342,6 @@
       ]
     },
     {
-      "id": "icon-0150",
       "exportName": "scmdiMissileRacks",
       "exportAliases": [],
       "name": "missile-racks",
@@ -7524,7 +7375,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/missile_racks.svg",
         "sha256": "1a4ff003d30ed1d117f30284e3bea76121098a2631426ebced4a72b8cb000c67"
       },
       "designSources": [
@@ -7536,7 +7386,6 @@
       ]
     },
     {
-      "id": "icon-0151",
       "exportName": "scmdiPersonalWeaponPrimary",
       "exportAliases": [],
       "name": "personal-weapon-primary",
@@ -7574,7 +7423,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/personal_weapon_primary_alt.svg",
         "sha256": "d2ee54a83cb8697c1362ce6175433a1c8c1babe7a307c05262bcfc8ff64bc675",
         "modified": true,
         "adaptation": "processed",
@@ -7590,7 +7438,6 @@
       ]
     },
     {
-      "id": "icon-0152",
       "exportName": "scmdiQuantumDrive",
       "exportAliases": [],
       "name": "quantum-drive",
@@ -7624,7 +7471,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/quantum_drive.svg",
         "sha256": "329a9cc3e5d26fe7dcd238e8fb4bd9a813139fe75ece35d149afab5cc271be63",
         "modified": true,
         "adaptation": "processed",
@@ -7640,7 +7486,6 @@
       ]
     },
     {
-      "id": "icon-0153",
       "exportName": "scmdiQuantumDriveOff",
       "exportAliases": [],
       "name": "quantum-drive-off",
@@ -7675,7 +7520,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/quantum_drive_off.svg",
         "sha256": "3d3894b2cdce811656a52c6d0403b789ea1fbab806d59971ca10637407283ded",
         "modified": true,
         "adaptation": "processed",
@@ -7691,7 +7535,6 @@
       ]
     },
     {
-      "id": "icon-0154",
       "exportName": "scmdiQuantumMarkerSpaceStation",
       "exportAliases": [],
       "name": "quantum-marker-space-station",
@@ -7727,7 +7570,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/quantum_marker_space_station.svg",
         "sha256": "2a2fd1a935be46c0f679366b2c9c947963457c05b5b637a9ba6f856eae8b5916",
         "modified": true,
         "adaptation": "processed",
@@ -7743,7 +7585,6 @@
       ]
     },
     {
-      "id": "icon-0155",
       "exportName": "scmdiShieldBubble",
       "exportAliases": [],
       "name": "shield-bubble",
@@ -7777,7 +7618,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/shields_bubble.svg",
         "sha256": "0c2b803a7da139a09c250e4ec7e5eea43322a3344b2d5165488d710fbed5e5ed",
         "modified": true,
         "adaptation": "processed",
@@ -7793,7 +7633,6 @@
       ]
     },
     {
-      "id": "icon-0156",
       "exportName": "scmdiTurretManned",
       "exportAliases": [],
       "name": "turret-manned",
@@ -7829,7 +7668,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/turret_manned.svg",
         "sha256": "b49beebea8e28fcd7f1005b0416686de99ef307f38857b5cd1c1c1fb5c21a57e",
         "modified": true,
         "adaptation": "processed",
@@ -7861,7 +7699,6 @@
       ]
     },
     {
-      "id": "icon-0157",
       "exportName": "scmdiTurretRemote",
       "exportAliases": [],
       "name": "turret-remote",
@@ -7897,7 +7734,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/turret_remote.svg",
         "sha256": "e3a69ec94c2b316ae5b9efa413013ab03ed54ae64d2885fd5e25386c51d87a4c",
         "modified": true,
         "adaptation": "processed",
@@ -7913,7 +7749,6 @@
       ]
     },
     {
-      "id": "icon-0158",
       "exportName": "scmdiVtol",
       "exportAliases": [],
       "name": "vtol",
@@ -7945,7 +7780,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/vtol.svg",
         "sha256": "c9c457166ae71d81fe0e8decf5b867aca27925ac2d697bd9f902a20a46fef037",
         "modified": true,
         "adaptation": "processed",
@@ -7961,7 +7795,6 @@
       ]
     },
     {
-      "id": "icon-0159",
       "exportName": "scmdiVtolOff",
       "exportAliases": [],
       "name": "vtol-off",
@@ -7995,7 +7828,6 @@
         "license": "Apache-2.0",
         "reviewed": true,
         "collection": "icons-StarCitizen/new",
-        "file": "icons/sources/design/vtol_off.svg",
         "sha256": "80d024f53055d8761ff71167a46c4e0af01c96098e67939b99302a01a1b1e60b",
         "modified": true,
         "adaptation": "processed",
@@ -8009,163 +7841,711 @@
           "sha256": "80d024f53055d8761ff71167a46c4e0af01c96098e67939b99302a01a1b1e60b"
         }
       ]
+    },
+    {
+      "exportName": "scmdiJumpPoint",
+      "exportAliases": [],
+      "name": "jump-point",
+      "label": {
+        "en": "Jump Point",
+        "zh": "跳跃点"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "flight",
+      "tags": [
+        "starmap",
+        "跃迁点"
+      ],
+      "actions": [],
+      "path": "M7.342,16.999c-0.55,1.829 -1.395,3.001 -2.342,3.001c-1.656,0 -3,-3.585 -3,-8c-0,-4.415 1.344,-8 3,-8c0.947,0 1.792,1.172 2.342,3.001c0.999,1.152 2.555,2.374 4.658,2.374c2.103,0 3.659,-1.222 4.658,-2.374c0.55,-1.829 1.395,-3.001 2.342,-3.001c1.656,0 3,3.585 3,8c0,4.415 -1.344,8 -3,8c-0.947,0 -1.792,-1.172 -2.342,-3.001c-0.999,-1.152 -2.555,-2.374 -4.658,-2.374c-2.103,0 -3.659,1.222 -4.658,2.374Zm8.808,-7.505c-1.112,0.797 -2.5,1.381 -4.15,1.381c-1.65,0 -3.038,-0.584 -4.15,-1.381c0.097,0.788 0.15,1.631 0.15,2.506c-0,0.875 -0.053,1.718 -0.15,2.506c1.112,-0.797 2.5,-1.381 4.15,-1.381c1.65,0 3.038,0.584 4.15,1.381c-0.097,-0.788 -0.15,-1.631 -0.15,-2.506c0,-0.875 0.053,-1.718 0.15,-2.506Zm-11.15,-2.494c-0.92,0 -1.667,2.24 -1.667,5c0,2.76 0.747,5 1.667,5c0.92,0 1.667,-2.24 1.667,-5c-0,-2.76 -0.747,-5 -1.667,-5Zm14,0c-0.92,0 -1.667,2.24 -1.667,5c0,2.76 0.747,5 1.667,5c0.92,0 1.667,-2.24 1.667,-5c-0,-2.76 -0.747,-5 -1.667,-5Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "original",
+        "reviewed": true
+      }
+    },
+    {
+      "exportName": "scmdiMissile",
+      "exportAliases": [],
+      "name": "missile",
+      "label": {
+        "en": "Missile",
+        "zh": "导弹"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "missiles",
+        "载具武器"
+      ],
+      "actions": [],
+      "path": "M15.054,14.663l-0.948,1.337l-1.331,-2.524l-0.805,0.35l-1.796,-1.796l0.35,-0.805l-2.524,-1.33l1.338,-0.95l2.971,0.498l1.383,-1.383l1.075,-0.353l1.824,-1.824l-1.236,-1.236l0.641,-0.413l1.996,0.248l1.687,-1.687l2.321,-0.795l-0.795,2.321l-1.687,1.688l0.248,1.995l-0.413,0.641l-1.235,-1.236l-1.825,1.824l-0.35,1.075l-1.386,1.383l0.497,2.972Zm-8.018,0.063l-2.797,0.56l3.918,-2.798c0.158,-0.158 0.498,-0.104 0.916,0.111l-1.756,1.288l0.958,0.106l-1.238,2.972l2.971,-1.239l0.107,0.959l1.287,-1.756c0.215,0.418 0.269,0.758 0.111,0.916l-2.798,3.917l0.559,-2.798l-7.274,5.036l5.036,-7.275Zm2.505,-1.645c0.001,-0.014 0.005,-0.025 0.013,-0.033c0.077,-0.078 0.453,0.173 0.84,0.559c0.386,0.386 0.637,0.762 0.559,0.84c-0.007,0.008 -0.019,0.012 -0.032,0.013l-2.346,0.966l0.966,-2.345Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiTurret",
+      "exportAliases": [],
+      "name": "turret",
+      "label": {
+        "en": "Turret",
+        "zh": "炮塔"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "turrets",
+        "载具武器"
+      ],
+      "actions": [],
+      "path": "M19.071,4.929c3.903,3.903 3.903,10.239 0,14.142c-3.903,3.903 -10.239,3.903 -14.142,0c-3.903,-3.903 -3.903,-10.239 -0,-14.142l-1.793,-1.793l5,0l0,5l-1.793,-1.793c-3.122,3.122 -3.122,8.192 0,11.314c3.122,3.122 8.192,3.122 11.314,-0c3.122,-3.122 3.122,-8.192 -0,-11.314l-1.793,1.793l-0,-5l5,0l-1.793,1.793Zm-6.071,4.242c1.165,0.412 2,1.524 2,2.829c-0,1.656 -1.344,3 -3,3c-1.656,-0 -3,-1.344 -3,-3c-0,-1.305 0.835,-2.417 2,-2.829l-0,-7.171l2,0l-0,7.171Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiSignalCrossSection",
+      "exportAliases": [],
+      "name": "signal-cross-section",
+      "label": {
+        "en": "Cross Section Signal",
+        "zh": "截面信号"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "CS",
+        "emission",
+        "雷达"
+      ],
+      "actions": [],
+      "path": "M12,9.917l4.167,2.083l-4.167,2.083l-4.167,-2.083l4.167,-2.083Zm-0.833,-0.834l-5.834,2.917l5.834,2.917l-1.667,0.833l-7.5,-3.75l7.5,-3.75l1.667,0.833Zm1.666,5.834l5.834,-2.917l-5.834,-2.917l1.667,-0.833l7.5,3.75l-7.5,3.75l-1.667,-0.833Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiSignalInfrared",
+      "exportAliases": [],
+      "name": "signal-infrared",
+      "label": {
+        "en": "Infrared Signal",
+        "zh": "红外信号"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "IR",
+        "emission",
+        "雷达"
+      ],
+      "actions": [],
+      "path": "M6.985,17.015c0,0 0,-3.761 -1.254,-5.015c-1.254,-1.254 -1.254,-5.015 -1.254,-5.015l2.508,0c0,0 0,3.761 1.254,5.015c1.253,1.254 1.253,5.015 1.253,5.015l-2.507,0Zm7.523,2.508l-2.508,0l-0,-2.508c-0,0 -0,-3.761 -1.254,-5.015c-1.254,-1.254 -1.254,-5.015 -1.254,-5.015l-0,-2.508l2.508,0l-0,2.508c-0,0 -0,3.761 1.254,5.015c1.254,1.254 1.254,5.015 1.254,5.015l-0,2.508Zm2.507,-2.508c-0,0 -0,-3.761 -1.254,-5.015c-1.253,-1.254 -1.253,-5.015 -1.253,-5.015l2.507,0c-0,0 -0,3.761 1.254,5.015c1.254,1.254 1.254,5.015 1.254,5.015l-2.508,0Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiSignalElectromagnetic",
+      "exportAliases": [],
+      "name": "signal-electromagnetic",
+      "label": {
+        "en": "Electromagnetic Signal",
+        "zh": "电磁信号"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "EM",
+        "emission",
+        "雷达"
+      ],
+      "actions": [],
+      "path": "M15.75,2l-10,12.5l5,0l-2.5,7.5l10,-12.5l-5,0l2.5,-7.5Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiDamagePhysical",
+      "exportAliases": [],
+      "name": "damage-physical",
+      "label": {
+        "en": "Physical Damage",
+        "zh": "物理伤害"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "ballistic damage",
+        "弹道伤害"
+      ],
+      "actions": [],
+      "path": "M6.253,10.439l0.878,1.738l-0.005,9.269l-0.554,0.554l-3.161,0l-0.554,-0.554l0.008,-9.274l0.882,-1.734l0.001,-4.022l1.252,-4.398l1.253,4.398l0,4.023Zm7,0l0.878,1.738l-0.005,9.269l-0.554,0.554l-3.161,0l-0.554,-0.554l0.008,-9.274l0.882,-1.734l0.001,-4.022l1.252,-4.398l1.253,4.398l0,4.023Zm6.999,0l0.879,1.738l-0.005,9.269l-0.554,0.554l-3.161,0l-0.555,-0.554l0.009,-9.274l0.882,-1.734l0,-4.022l1.253,-4.398l1.252,4.398l0,4.023Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "license": "Apache-2.0",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      },
+      "aliasOf": "scmdiWeapons"
+    },
+    {
+      "exportName": "scmdiDamageEnergy",
+      "exportAliases": [],
+      "name": "damage-energy",
+      "label": {
+        "en": "Energy Damage",
+        "zh": "能量伤害"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "damage type"
+      ],
+      "actions": [],
+      "path": "M11,2c-0,-0.552 0.448,-1 1,-1c0.552,0 1,0.448 1,1l-0,20c-0,0.552 -0.448,1 -1,1c-0.552,0 -1,-0.448 -1,-1l-0,-20Zm-1.5,19.648c-3.753,-1.085 -6.5,-4.548 -6.5,-8.648c0,-4.1 2.747,-7.563 6.5,-8.648l-0,2.108c-2.63,1.008 -4.5,3.557 -4.5,6.54c0,2.983 1.87,5.532 4.5,6.54l-0,2.108Zm5,-17.296c3.753,1.085 6.5,4.548 6.5,8.648c0,4.1 -2.747,7.563 -6.5,8.648l-0,-2.108c2.63,-1.008 4.5,-3.557 4.5,-6.54c-0,-2.983 -1.87,-5.532 -4.5,-6.54l0,-2.108Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiDamageDistortion",
+      "exportAliases": [],
+      "name": "damage-distortion",
+      "label": {
+        "en": "Distortion Damage",
+        "zh": "畸变伤害"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "damage type",
+        "失真伤害"
+      ],
+      "actions": [],
+      "path": "M15.289,4.621c0.855,0.335 1.64,0.794 2.335,1.352l-1.427,1.424c-0.437,-0.328 -0.917,-0.608 -1.432,-0.829l0.524,-1.947Zm3.746,2.769c0.562,0.705 1.018,1.493 1.348,2.336l-1.948,0.521c-0.218,-0.51 -0.496,-0.99 -0.826,-1.433l1.426,-1.424Zm1.866,4.268c0.132,0.875 0.136,1.782 -0.004,2.699l-1.947,-0.524c0.068,-0.56 0.067,-1.115 0.003,-1.655l1.948,-0.52Zm-0.522,4.631c-0.335,0.855 -0.794,1.64 -1.352,2.335l-1.424,-1.427c0.328,-0.437 0.608,-0.917 0.829,-1.432l1.947,0.524Zm-2.769,3.746c-0.705,0.562 -1.493,1.018 -2.336,1.348l-0.521,-1.948c0.51,-0.218 0.99,-0.496 1.433,-0.826l1.424,1.426Zm-14.54,-8.167c0.115,-0.912 0.368,-1.785 0.738,-2.596l1.731,1.034c-0.212,0.505 -0.365,1.038 -0.453,1.592l-2.016,-0.03Zm1.765,-4.312c0.546,-0.718 1.198,-1.352 1.935,-1.88l0.982,1.761c-0.44,0.337 -0.838,0.724 -1.186,1.153l-1.731,-1.034Zm-1.135,8.929c-0.342,-0.816 -0.569,-1.694 -0.658,-2.617l2.016,0.029c0.071,0.56 0.209,1.098 0.403,1.605l-1.761,0.983Zm2.863,3.689c-0.705,-0.534 -1.342,-1.181 -1.881,-1.935l1.759,-0.984c0.343,0.448 0.731,0.845 1.154,1.187l-1.032,1.732Zm5.73,-18.881c0.39,-0.39 1.024,-0.39 1.414,-0c0.39,0.39 0.39,1.024 0,1.414l-1.463,1.464c-0.203,0.202 -0.312,0.479 -0.302,0.764c0.009,0.286 0.137,0.555 0.352,0.744l0.616,0.539c0.658,0.576 1.036,1.408 1.036,2.283c-0,0.874 -0.378,1.706 -1.036,2.282l-0.504,0.441c-0.224,0.196 -0.353,0.479 -0.353,0.777c-0,0.298 0.128,0.581 0.352,0.777l0.507,0.444c0.658,0.577 1.034,1.409 1.034,2.284c-0.001,0.875 -0.379,1.706 -1.038,2.282l-0.612,0.534c-0.215,0.188 -0.343,0.458 -0.353,0.744c-0.01,0.285 0.1,0.563 0.302,0.765l1.462,1.462c0.39,0.39 0.39,1.024 0,1.414c-0.39,0.39 -1.024,0.39 -1.414,0l-1.462,-1.462c-0.594,-0.594 -0.915,-1.407 -0.887,-2.247c0.029,-0.839 0.404,-1.629 1.036,-2.182l0.612,-0.535c0.225,-0.196 0.353,-0.479 0.354,-0.777c-0,-0.298 -0.128,-0.581 -0.353,-0.778l-0.506,-0.444c-0.658,-0.576 -1.034,-1.408 -1.034,-2.282c0,-0.874 0.378,-1.706 1.036,-2.281l0.504,-0.441c0.224,-0.196 0.353,-0.48 0.353,-0.778c-0,-0.297 -0.129,-0.581 -0.353,-0.777l-0.616,-0.539c-0.632,-0.553 -1.006,-1.343 -1.034,-2.182c-0.028,-0.839 0.293,-1.652 0.886,-2.246l1.464,-1.463Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiDamageDeflectionPhysical",
+      "exportAliases": [],
+      "name": "damage-deflection-physical",
+      "label": {
+        "en": "Physical Damage Deflection",
+        "zh": "物理伤害偏转"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "defense",
+      "tags": [
+        "armor",
+        "deflection threshold",
+        "装甲"
+      ],
+      "actions": [],
+      "path": "M3.896,5.896l-2.896,-2.895l1.414,-1.415l20,20l-1.415,1.414l-1,-1l-2.588,0l-0.555,-0.554l0.003,-2.587l-2.73,-2.73l-0.003,5.317l-0.554,0.554l-3.161,0l-0.554,-0.554l0.008,-9.274l0.103,-0.203l-3.715,-3.715l0,2.185l0.878,1.738l-0.005,9.269l-0.554,0.554l-3.161,0l-0.554,-0.554l0.008,-9.274l0.882,-1.734l0.001,-4.022l0.148,-0.52Zm6.852,1.203l-0,-0.683l1.252,-4.398l1.253,4.398l-0,3.188l-2.505,-2.505Zm6.116,6.116l0.001,-1.043l0.882,-1.734l0,-4.022l1.253,-4.398l1.252,4.398l-0,4.023l0.879,1.738l-0.003,5.302l-4.264,-4.264Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "license": "Apache-2.0",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      },
+      "aliasOf": "scmdiWeaponsOff"
+    },
+    {
+      "exportName": "scmdiDamageDeflectionEnergy",
+      "exportAliases": [],
+      "name": "damage-deflection-energy",
+      "label": {
+        "en": "Energy Damage Deflection",
+        "zh": "能量伤害偏转"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "defense",
+      "tags": [
+        "armor",
+        "deflection threshold",
+        "装甲"
+      ],
+      "actions": [],
+      "path": "M4.39,7.192L0.635,3.437L2.054,2.018L22,21.964L20.581,23.383L16.808,19.61C14.034,21.365 10.506,21.456 7.653,19.883L9.143,18.392C11.122,19.275 13.429,19.194 15.348,18.149L11.306,14.108L6.343,19.071C5.953,19.461 5.319,19.461 4.929,19.071C4.539,18.681 4.539,18.047 4.929,17.657L9.892,12.694L5.851,8.652C4.806,10.571 4.725,12.878 5.608,14.857L4.117,16.347C2.544,13.494 2.635,9.966 4.39,7.192ZM6.764,4.679C9.596,2.649 13.345,2.462 16.347,4.117L14.857,5.608C12.72,4.655 10.203,4.825 8.203,6.118L6.764,4.679ZM12.336,10.25L19.071,3.515C19.461,3.124 20.095,3.124 20.485,3.515C20.876,3.905 20.876,4.539 20.485,4.929L13.75,11.664L12.336,10.25ZM17.882,15.797C19.175,13.797 19.345,11.28 18.392,9.143L19.883,7.653C21.538,10.655 21.351,14.404 19.321,17.236L17.882,15.797Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiDamageDeflectionDistortion",
+      "exportAliases": [],
+      "name": "damage-deflection-distortion",
+      "label": {
+        "en": "Distortion Damage Deflection",
+        "zh": "畸变伤害偏转"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "defense",
+      "tags": [
+        "armor",
+        "deflection threshold",
+        "装甲"
+      ],
+      "actions": [],
+      "path": "M4.39,7.192L0.635,3.437L2.054,2.018L22,21.964L20.581,23.383L11.942,14.744C11.842,14.887 11.729,15.022 11.604,15.147C10.984,15.765 10.129,16.085 9.256,16.027L8.446,15.971C8.161,15.952 7.879,16.053 7.67,16.248C7.461,16.442 7.343,16.717 7.343,17.002L7.343,19.07C7.343,19.622 6.894,20.07 6.343,20.07C5.791,20.07 5.343,19.622 5.343,19.07L5.343,17.002C5.343,16.162 5.691,15.361 6.305,14.786C6.918,14.214 7.742,13.92 8.58,13.976L9.391,14.03C9.689,14.051 9.979,13.941 10.191,13.731C10.322,13.6 10.414,13.438 10.46,13.262L5.85,8.652C5.762,8.814 5.681,8.978 5.607,9.144L3.666,8.594C3.864,8.112 4.105,7.642 4.39,7.192ZM6.763,4.677C7.413,4.212 8.113,3.843 8.843,3.57L9.336,5.525C8.943,5.686 8.564,5.883 8.202,6.117L6.763,4.677ZM11.692,9.606C12.262,9.192 12.963,8.987 13.675,9.035L14.344,9.079C14.641,9.099 14.933,8.989 15.143,8.779C15.353,8.569 15.463,8.277 15.443,7.98L15.389,7.163C15.333,6.325 15.627,5.502 16.201,4.889C16.774,4.276 17.576,3.928 18.415,3.927L20.485,3.928C21.036,3.928 21.485,4.376 21.485,4.928C21.485,5.479 21.036,5.928 20.485,5.928L18.415,5.928C18.129,5.928 17.856,6.047 17.661,6.255C17.466,6.464 17.366,6.744 17.384,7.03L17.439,7.847C17.497,8.719 17.176,9.575 16.557,10.194C15.939,10.812 15.083,11.133 14.211,11.075L13.543,11.03C13.412,11.022 13.283,11.038 13.161,11.076L11.692,9.606ZM20.25,8.4C20.618,9.241 20.848,10.121 20.945,11.007L18.929,11.005C18.852,10.464 18.711,9.926 18.503,9.406L20.25,8.4ZM20.941,13.007C20.84,13.902 20.605,14.782 20.242,15.612L18.497,14.603C18.703,14.088 18.846,13.552 18.926,13.005L20.941,13.007ZM15.599,20.249C14.757,20.617 13.878,20.848 12.992,20.945L12.994,18.929C13.535,18.852 14.072,18.71 14.593,18.502L15.599,20.249ZM10.992,20.94C10.096,20.839 9.216,20.604 8.387,20.242L9.396,18.496C9.911,18.702 10.447,18.845 10.993,18.925L10.992,20.94ZM10.783,3.083C11.676,2.961 12.586,2.974 13.48,3.122L12.929,5.062C12.38,4.989 11.825,4.981 11.276,5.038L10.783,3.083ZM3.082,13.227C2.961,12.351 2.968,11.443 3.121,10.529L5.06,11.077C4.986,11.636 4.979,12.191 5.037,12.732L3.082,13.227Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiDamageResistancePhysical",
+      "exportAliases": [],
+      "name": "damage-resistance-physical",
+      "label": {
+        "en": "Physical Damage Resistance",
+        "zh": "物理伤害抗性"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "defense",
+      "tags": [
+        "armor",
+        "装甲"
+      ],
+      "actions": [],
+      "path": "M12,1L21,5L21,11C21,16.55 17.16,21.74 12,23C6.84,21.74 3,16.55 3,11L3,5L12,1ZM12.827,9.969L12.827,7.327L12.004,4.439L11.182,7.327L11.181,9.968L10.602,11.107L10.597,17.197L10.96,17.561L13.036,17.561L13.4,17.197L13.403,11.11L12.827,9.969ZM17.423,9.969L17.423,7.327L16.601,4.439L15.778,7.327L15.778,9.968L15.199,11.107L15.193,17.197L15.557,17.561L17.633,17.561L17.997,17.197L18,11.11L17.423,9.969ZM8.23,9.969L8.23,7.327L7.407,4.439L6.585,7.327L6.584,9.968L6.005,11.107L6,17.197L6.364,17.561L8.44,17.561L8.803,17.197L8.807,11.11L8.23,9.969Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference.",
+        "additionalSources": [
+          {
+            "kind": "mdi-derived",
+            "mdiName": "shield",
+            "mdiExport": "mdiShield",
+            "modified": true,
+            "referenceVersion": "7.4.47",
+            "url": "https://pictogrammers.com/library/mdi/icon/shield/",
+            "author": "Austin Andrews",
+            "authorEvidence": "https://github.com/Templarian/MaterialDesign/blob/2424e748e0cc63ab7b9c095a099b9fe239b737c0/meta.json#L96437-L96450",
+            "license": "Apache-2.0",
+            "reviewed": true,
+            "changes": "Modified from MDI shield for SCMDI by incorporating the physical damage symbol into the shield silhouette."
+          }
+        ]
+      }
+    },
+    {
+      "exportName": "scmdiDamageResistanceEnergy",
+      "exportAliases": [],
+      "name": "damage-resistance-energy",
+      "label": {
+        "en": "Energy Damage Resistance",
+        "zh": "能量伤害抗性"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "defense",
+      "tags": [
+        "armor",
+        "装甲"
+      ],
+      "actions": [],
+      "path": "M12,1L21,5L21,11C21,16.55 17.16,21.74 12,23C6.84,21.74 3,16.55 3,11L3,5L12,1ZM11.333,5.333L11.333,18.667C11.333,19.035 11.632,19.333 12,19.333C12.368,19.333 12.667,19.035 12.667,18.667L12.667,5.333C12.667,4.965 12.368,4.667 12,4.667C11.632,4.667 11.333,4.965 11.333,5.333ZM13.667,6.901L13.667,8.307C15.42,8.979 16.667,10.678 16.667,12.667C16.667,14.655 15.42,16.355 13.667,17.027L13.667,18.432C16.169,17.709 18,15.4 18,12.667C18,9.933 16.169,7.625 13.667,6.901ZM10.333,18.432L10.333,17.027C8.58,16.355 7.333,14.655 7.333,12.667C7.333,10.678 8.58,8.979 10.333,8.307L10.333,6.901C7.831,7.625 6,9.933 6,12.667C6,15.4 7.831,17.709 10.333,18.432Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference.",
+        "additionalSources": [
+          {
+            "kind": "mdi-derived",
+            "mdiName": "shield",
+            "mdiExport": "mdiShield",
+            "modified": true,
+            "referenceVersion": "7.4.47",
+            "url": "https://pictogrammers.com/library/mdi/icon/shield/",
+            "author": "Austin Andrews",
+            "authorEvidence": "https://github.com/Templarian/MaterialDesign/blob/2424e748e0cc63ab7b9c095a099b9fe239b737c0/meta.json#L96437-L96450",
+            "license": "Apache-2.0",
+            "reviewed": true,
+            "changes": "Modified from MDI shield for SCMDI by incorporating the energy damage symbol into the shield silhouette."
+          }
+        ]
+      }
+    },
+    {
+      "exportName": "scmdiDamageResistanceDistortion",
+      "exportAliases": [],
+      "name": "damage-resistance-distortion",
+      "label": {
+        "en": "Distortion Damage Resistance",
+        "zh": "畸变伤害抗性"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "defense",
+      "tags": [
+        "armor",
+        "装甲"
+      ],
+      "actions": [],
+      "path": "M12,1L21,5L21,11C21,16.55 17.16,21.74 12,23C6.84,21.74 3,16.55 3,11L3,5L12,1ZM12.162,4.821L11.18,5.802C10.782,6.2 10.567,6.745 10.586,7.308C10.605,7.87 10.855,8.4 11.279,8.771L11.692,9.132C11.842,9.263 11.929,9.454 11.929,9.653C11.929,9.853 11.842,10.043 11.692,10.174L11.354,10.47C10.913,10.856 10.66,11.414 10.66,11.999C10.66,12.585 10.912,13.143 11.353,13.53L11.692,13.827C11.843,13.959 11.929,14.149 11.929,14.349C11.928,14.549 11.842,14.738 11.692,14.87L11.281,15.228C10.857,15.599 10.606,16.129 10.587,16.691C10.568,17.255 10.783,17.8 11.181,18.198L12.162,19.178C12.423,19.44 12.848,19.44 13.11,19.178C13.371,18.917 13.371,18.492 13.11,18.23L12.129,17.25C11.994,17.115 11.92,16.928 11.927,16.737C11.934,16.545 12.019,16.364 12.164,16.238L12.574,15.88C13.016,15.494 13.269,14.937 13.27,14.35C13.27,13.764 13.018,13.206 12.577,12.819L12.237,12.521C12.086,12.39 12.001,12.2 12.001,12C12.001,11.8 12.087,11.611 12.237,11.479L12.575,11.184C13.016,10.797 13.27,10.24 13.27,9.654C13.27,9.067 13.016,8.509 12.575,8.123L12.162,7.761C12.018,7.635 11.932,7.454 11.926,7.263C11.919,7.072 11.993,6.886 12.129,6.75L13.11,5.769C13.371,5.507 13.371,5.082 13.11,4.821C12.848,4.559 12.423,4.559 12.162,4.821ZM16.682,8.909L15.726,9.863C15.947,10.16 16.133,10.482 16.28,10.824L17.586,10.475C17.364,9.91 17.059,9.381 16.682,8.909ZM15.726,17.387L14.772,16.431C14.475,16.652 14.153,16.838 13.811,16.984L14.16,18.291C14.725,18.069 15.254,17.764 15.726,17.387ZM14.17,7.052L13.819,8.357C14.164,8.506 14.486,8.693 14.779,8.913L15.736,7.959C15.27,7.584 14.744,7.277 14.17,7.052ZM8.32,17.48L9.012,16.319C8.728,16.089 8.468,15.823 8.238,15.523L7.059,16.183C7.42,16.688 7.847,17.122 8.32,17.48ZM5.978,11.911L7.329,11.931C7.388,11.56 7.491,11.202 7.633,10.864L6.473,10.17C6.225,10.714 6.055,11.3 5.978,11.911ZM7.161,9.02L8.322,9.713C8.555,9.426 8.822,9.166 9.117,8.94L8.459,7.759C7.964,8.113 7.527,8.539 7.161,9.02ZM6.4,15.007L7.581,14.347C7.451,14.008 7.358,13.647 7.311,13.271L5.959,13.252C6.019,13.871 6.171,14.459 6.4,15.007ZM17.933,11.77L16.627,12.119C16.67,12.481 16.67,12.853 16.625,13.228L17.93,13.58C18.024,12.965 18.021,12.357 17.933,11.77ZM17.583,14.875L16.278,14.524C16.129,14.869 15.942,15.191 15.722,15.484L16.676,16.441C17.051,15.975 17.358,15.448 17.583,14.875Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference.",
+        "additionalSources": [
+          {
+            "kind": "mdi-derived",
+            "mdiName": "shield",
+            "mdiExport": "mdiShield",
+            "modified": true,
+            "referenceVersion": "7.4.47",
+            "url": "https://pictogrammers.com/library/mdi/icon/shield/",
+            "author": "Austin Andrews",
+            "authorEvidence": "https://github.com/Templarian/MaterialDesign/blob/2424e748e0cc63ab7b9c095a099b9fe239b737c0/meta.json#L96437-L96450",
+            "license": "Apache-2.0",
+            "reviewed": true,
+            "changes": "Modified from MDI shield for SCMDI by incorporating the distortion damage symbol into the shield silhouette."
+          }
+        ]
+      }
+    },
+    {
+      "exportName": "scmdiFiringModeFullAuto",
+      "exportAliases": [],
+      "name": "firing-mode-full-auto",
+      "label": {
+        "en": "Full-Auto Firing Mode",
+        "zh": "全自动开火模式"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "automatic fire",
+        "射击模式"
+      ],
+      "actions": [],
+      "path": "M13.564,6.268l-1.738,0.878l-9.269,-0.005l-0.554,-0.554l0,-3.161l0.554,-0.554l9.274,0.008l1.734,0.882l4.022,0.001l4.398,1.252l-4.398,1.253l-4.023,0Zm-0,7l-1.738,0.878l-9.269,-0.005l-0.554,-0.554l0,-3.161l0.554,-0.554l9.274,0.008l1.734,0.882l4.022,0.001l4.398,1.252l-4.398,1.253l-4.023,-0Zm-0,6.999l-1.738,0.879l-9.269,-0.005l-0.554,-0.554l0,-3.161l0.554,-0.555l9.274,0.009l1.734,0.882l4.022,-0l4.398,1.253l-4.398,1.252l-4.023,0Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiFiringModeBurst",
+      "exportAliases": [],
+      "name": "firing-mode-burst",
+      "label": {
+        "en": "Burst Firing Mode",
+        "zh": "点射开火模式"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "burst fire",
+        "射击模式"
+      ],
+      "actions": [],
+      "path": "M13.564,9.759l-1.738,0.878l-9.269,-0.005l-0.554,-0.554l0,-3.161l0.554,-0.554l9.274,0.008l1.734,0.882l4.022,0.001l4.398,1.252l-4.398,1.253l-4.023,-0Zm-0,6.999l-1.738,0.879l-9.269,-0.005l-0.554,-0.554l0,-3.161l0.554,-0.555l9.274,0.009l1.734,0.882l4.022,-0l4.398,1.253l-4.398,1.252l-4.023,-0Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiFiringModeSemiAuto",
+      "exportAliases": [],
+      "name": "firing-mode-semi-auto",
+      "label": {
+        "en": "Semi-Auto Firing Mode",
+        "zh": "半自动开火模式"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "targeting",
+      "tags": [
+        "semi-automatic fire",
+        "射击模式"
+      ],
+      "actions": [],
+      "path": "M13.564,13.258l-1.738,0.879l-9.269,-0.005l-0.554,-0.553l0,-3.162l0.554,-0.554l9.274,0.009l1.734,0.882l4.022,-0l4.398,1.253l-4.398,1.252l-4.023,-0Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "game-derived",
+        "reviewed": true,
+        "modified": true,
+        "adaptation": "processed",
+        "reference": "Star Citizen in-game assets",
+        "changes": "Modified using Star Citizen in-game assets as reference."
+      }
+    },
+    {
+      "exportName": "scmdiCommArray",
+      "exportAliases": [],
+      "name": "comm-array",
+      "label": {
+        "en": "Comm Array",
+        "zh": "通信阵列"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "utility",
+      "tags": [
+        "communication satellite",
+        "starmap",
+        "通信卫星"
+      ],
+      "actions": [],
+      "path": "M19.2,17.4c0.994,-0 1.8,0.806 1.8,1.8c0,0.994 -0.806,1.8 -1.8,1.8c-0.994,-0 -1.8,-0.806 -1.8,-1.8c0,-0.994 0.806,-1.8 1.8,-1.8Zm-16.2,1.8c-0,-8.941 7.259,-16.2 16.2,-16.2l0,2.43c-7.6,-0 -13.77,6.17 -13.77,13.77l-2.43,-0Zm4.86,-0c-0,-6.259 5.081,-11.34 11.34,-11.34l0,2.43c-4.918,-0 -8.91,3.992 -8.91,8.91l-2.43,-0Zm4.86,-0c0,-3.577 2.903,-6.48 6.48,-6.48l0,2.43c-2.236,-0 -4.05,1.814 -4.05,4.05l-2.43,-0Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "original",
+        "reviewed": true
+      }
+    },
+    {
+      "exportName": "scmdiCave",
+      "exportAliases": [],
+      "name": "cave",
+      "label": {
+        "en": "Cave",
+        "zh": "洞穴"
+      },
+      "description": {
+        "en": "",
+        "zh": ""
+      },
+      "category": "utility",
+      "tags": [
+        "starmap",
+        "地点"
+      ],
+      "actions": [],
+      "path": "M23,18l-22,0l7.25,-10.67l2,2.67l3.75,-5l9,13Zm-8,-1l0,-2c0,-1.656 -1.344,-3 -3,-3c-1.656,0 -3,1.344 -3,3l0,2l6,0Z",
+      "naming": {
+        "status": "confirmed",
+        "candidates": [],
+        "notes": ""
+      },
+      "source": {
+        "kind": "original",
+        "reviewed": true
+      }
     }
   ],
-  "reviewMigration": {
-    "fromRevision": "6c6f1a1414cbbcc9+design-a3ecb0ce4f150a85",
-    "eligibleIds": [
-      "icon-0141",
-      "icon-0001",
-      "icon-0002",
-      "icon-0003",
-      "icon-0004",
-      "icon-0005",
-      "icon-0006",
-      "icon-0007",
-      "icon-0008",
-      "icon-0009",
-      "icon-0010",
-      "icon-0011",
-      "icon-0012",
-      "icon-0013",
-      "icon-0014",
-      "icon-0015",
-      "icon-0016",
-      "icon-0017",
-      "icon-0018",
-      "icon-0019",
-      "icon-0020",
-      "icon-0021",
-      "icon-0022",
-      "icon-0025",
-      "icon-0026",
-      "icon-0027",
-      "icon-0028",
-      "icon-0029",
-      "icon-0030",
-      "icon-0031",
-      "icon-0032",
-      "icon-0033",
-      "icon-0034",
-      "icon-0035",
-      "icon-0036",
-      "icon-0037",
-      "icon-0038",
-      "icon-0039",
-      "icon-0040",
-      "icon-0041",
-      "icon-0042",
-      "icon-0043",
-      "icon-0044",
-      "icon-0045",
-      "icon-0046",
-      "icon-0047",
-      "icon-0048",
-      "icon-0049",
-      "icon-0050",
-      "icon-0051",
-      "icon-0052",
-      "icon-0053",
-      "icon-0054",
-      "icon-0055",
-      "icon-0056",
-      "icon-0057",
-      "icon-0058",
-      "icon-0059",
-      "icon-0060",
-      "icon-0061",
-      "icon-0062",
-      "icon-0063",
-      "icon-0064",
-      "icon-0065",
-      "icon-0066",
-      "icon-0067",
-      "icon-0068",
-      "icon-0069",
-      "icon-0070",
-      "icon-0071",
-      "icon-0072",
-      "icon-0073",
-      "icon-0074",
-      "icon-0075",
-      "icon-0076",
-      "icon-0077",
-      "icon-0078",
-      "icon-0079",
-      "icon-0080",
-      "icon-0081",
-      "icon-0082",
-      "icon-0083",
-      "icon-0084",
-      "icon-0085",
-      "icon-0086",
-      "icon-0087",
-      "icon-0088",
-      "icon-0089",
-      "icon-0090",
-      "icon-0091",
-      "icon-0092",
-      "icon-0093",
-      "icon-0094",
-      "icon-0095",
-      "icon-0096",
-      "icon-0097",
-      "icon-0098",
-      "icon-0099",
-      "icon-0100",
-      "icon-0105",
-      "icon-0107",
-      "icon-0108",
-      "icon-0109",
-      "icon-0110",
-      "icon-0111",
-      "icon-0112",
-      "icon-0113",
-      "icon-0114",
-      "icon-0115",
-      "icon-0116",
-      "icon-0117",
-      "icon-0118",
-      "icon-0119",
-      "icon-0120",
-      "icon-0121",
-      "icon-0122",
-      "icon-0123",
-      "icon-0124",
-      "icon-0125",
-      "icon-0126",
-      "icon-0127",
-      "icon-0128",
-      "icon-0129",
-      "icon-0130",
-      "icon-0131",
-      "icon-0134",
-      "icon-0135",
-      "icon-0136",
-      "icon-0137",
-      "icon-0138",
-      "icon-0139",
-      "icon-0140",
-      "icon-0142",
-      "icon-0143",
-      "icon-0144",
-      "icon-0145",
-      "icon-0146",
-      "icon-0147",
-      "icon-0148",
-      "icon-0149",
-      "icon-0150",
-      "icon-0151",
-      "icon-0152",
-      "icon-0153",
-      "icon-0154",
-      "icon-0155",
-      "icon-0156",
-      "icon-0157",
-      "icon-0158",
-      "icon-0159"
-    ]
-  },
   "designImport": {
     "collection": "icons-StarCitizen/new",
     "eligible": 146,
@@ -8173,120 +8553,6 @@
       "_sub_off.afdesign",
       "_sub_toggle.svg",
       "target_pin_1.afdesign"
-    ]
-  },
-  "redirects": {
-    "icon-0023": "icon-0027",
-    "icon-0024": "icon-0027",
-    "icon-0101": "icon-0015",
-    "icon-0102": "icon-0016",
-    "icon-0103": "icon-0027",
-    "icon-0104": "icon-0016",
-    "icon-0106": "icon-0027",
-    "icon-0132": "icon-0144",
-    "icon-0133": "icon-0143"
-  },
-  "reviewApplication": {
-    "fromRevision": "6c6f1a1414cbbcc9+design-a3ecb0ce4f150a85",
-    "appliedIds": [
-      "icon-0109",
-      "icon-0142",
-      "icon-0026",
-      "icon-0136",
-      "icon-0137",
-      "icon-0138",
-      "icon-0139",
-      "icon-0131",
-      "icon-0130",
-      "icon-0133",
-      "icon-0132",
-      "icon-0135",
-      "icon-0134",
-      "icon-0129",
-      "icon-0140",
-      "icon-0110",
-      "icon-0010",
-      "icon-0009",
-      "icon-0147",
-      "icon-0001",
-      "icon-0108",
-      "icon-0011",
-      "icon-0104",
-      "icon-0082",
-      "icon-0081",
-      "icon-0083",
-      "icon-0084",
-      "icon-0093",
-      "icon-0086",
-      "icon-0085",
-      "icon-0087",
-      "icon-0088",
-      "icon-0090",
-      "icon-0089",
-      "icon-0091",
-      "icon-0092",
-      "icon-0006",
-      "icon-0007",
-      "icon-0008",
-      "icon-0103",
-      "icon-0016",
-      "icon-0025",
-      "icon-0096",
-      "icon-0097",
-      "icon-0003",
-      "icon-0156",
-      "icon-0151",
-      "icon-0067",
-      "icon-0066",
-      "icon-0073",
-      "icon-0072",
-      "icon-0069",
-      "icon-0070",
-      "icon-0015",
-      "icon-0005",
-      "icon-0013",
-      "icon-0012",
-      "icon-0014",
-      "icon-0027",
-      "icon-0023",
-      "icon-0024",
-      "icon-0004",
-      "icon-0157",
-      "icon-0064",
-      "icon-0053",
-      "icon-0054",
-      "icon-0055",
-      "icon-0056",
-      "icon-0057",
-      "icon-0075",
-      "icon-0076",
-      "icon-0077",
-      "icon-0079",
-      "icon-0080",
-      "icon-0078",
-      "icon-0065",
-      "icon-0071",
-      "icon-0074",
-      "icon-0068",
-      "icon-0107",
-      "icon-0106",
-      "icon-0102",
-      "icon-0101",
-      "icon-0100",
-      "icon-0028",
-      "icon-0029",
-      "icon-0030"
-    ],
-    "removedIds": [
-      "icon-0023",
-      "icon-0024",
-      "icon-0101",
-      "icon-0102",
-      "icon-0103",
-      "icon-0104",
-      "icon-0106",
-      "icon-0132",
-      "icon-0133"
     ]
   }
 }

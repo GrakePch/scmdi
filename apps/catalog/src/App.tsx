@@ -13,12 +13,11 @@ import { iconDescription, iconLabel, messages, useLanguage, type Language } from
 import { communityNotice } from './community-notice';
 import './language-control.css';
 import rawCatalog from '../../../icons/catalog.json';
-import { filterIcons, sourceGroups, svgMarkup } from './library.mjs';
+import { filterIcons, sourceGroups, sourceLicense, svgMarkup } from './library.mjs';
 import type { Catalog, IconRecord } from './types';
 
 const catalog = rawCatalog as Catalog;
 const initial = new URLSearchParams(location.hash.slice(1));
-const resolveId = (id: string) => catalog.redirects?.[id] ?? id;
 const iconSlug = (name: string) => name.replace(/^scmdi/, '').replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
 const ship = catalog.icons.find(icon => icon.exportName === 'scmdiShip') ?? catalog.icons[0];
 const parseSourceFilter = (value: string | null): SourceFilter => value === 'original' || value === 'mdi-alias' || value === 'mdi-derived' || value === 'game' ? value : 'all';
@@ -47,7 +46,7 @@ export default function App() {
   const { language, setLanguage, t } = useLanguage();
   const [query, setQuery] = useState(initial.get('q') ?? '');
   const [sourceFilter, setSourceFilter] = useState<SourceFilter>(() => parseSourceFilter(initial.get('source')));
-  const [selectedId, setSelectedId] = useState(resolveId(initial.get('icon') ?? ship.id));
+  const [selectedName, setSelectedName] = useState(initial.get('icon') ?? ship.exportName);
   const [detailOpen, setDetailOpen] = useState(initial.has('icon'));
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
     try { return localStorage.getItem('scmdi:theme') === 'dark' ? 'dark' : 'light'; }
@@ -66,7 +65,7 @@ export default function App() {
     for (const icon of matches) for (const group of sourceGroups(icon)) counts[group as SourceFilter]++;
     return counts;
   }, [query]);
-  const selected = catalog.icons.find(icon => icon.id === selectedId);
+  const selected = catalog.icons.find(icon => icon.exportName === selectedName);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
@@ -78,16 +77,16 @@ export default function App() {
     const params = new URLSearchParams();
     if (query) params.set('q', query);
     if (sourceFilter !== 'all') params.set('source', sourceFilter);
-    if (selectedId) params.set('icon', selectedId);
+    if (selectedName) params.set('icon', selectedName);
     history.replaceState(null, '', `${location.pathname}${location.search}#${params}`);
-  }, [query, selectedId, sourceFilter]);
+  }, [query, selectedName, sourceFilter]);
 
   useEffect(() => {
     const navigate = () => {
       const params = new URLSearchParams(location.hash.slice(1));
       setQuery(params.get('q') ?? '');
       setSourceFilter(parseSourceFilter(params.get('source')));
-      setSelectedId(resolveId(params.get('icon') ?? ship.id));
+      setSelectedName(params.get('icon') ?? ship.exportName);
       setDetailOpen(params.has('icon'));
     };
     const keydown = (event: KeyboardEvent) => {
@@ -120,18 +119,18 @@ export default function App() {
   }
 
   function selectIcon(icon: IconRecord) {
-    if (icon.id !== selectedId) {
+    if (icon.exportName !== selectedName) {
       const params = new URLSearchParams();
       if (query) params.set('q', query);
       if (sourceFilter !== 'all') params.set('source', sourceFilter);
-      params.set('icon', icon.id);
+      params.set('icon', icon.exportName);
       history.pushState(null, '', `#${params}`);
-      setSelectedId(icon.id);
+      setSelectedName(icon.exportName);
     }
     setDetailOpen(true);
   }
 
-  const details = selected ? <Inspector key={selected.id} icon={selected} language={language} onCopy={copy} onExportError={() => setToast('pngFailed')} onClose={compact ? () => setDetailOpen(false) : undefined} />
+  const details = selected ? <Inspector key={selected.exportName} icon={selected} language={language} onCopy={copy} onExportError={() => setToast('pngFailed')} onClose={compact ? () => setDetailOpen(false) : undefined} />
     : <ScrollSurface header={<div className="inspector-top"><span>{t.details}</span>{compact && <IconButton data-dialog-close aria-label={t.closeDetails} onClick={() => setDetailOpen(false)}><Glyph name="close" /></IconButton>}</div>}><div className="missing-icon"><Glyph name="search" size={36} /><h2>{t.missingIcon}</h2><Button color="tonal" onClick={() => selectIcon(ship)}>{t.backToLibrary}</Button></div></ScrollSurface>;
 
   return <div className="app">
@@ -161,8 +160,8 @@ export default function App() {
           </div>
           <GridDensityControl value={density} onChange={setDensity} labels={{ group: t.gridDensity, large: t.gridLarge, medium: t.gridMedium, compact: t.gridCompact }} />
         </div>
-        {results.length ? <div className="icon-grid" data-density={density} aria-label={t.resultGrid}>{results.map(icon => <button type="button" key={icon.id} className={`icon-card ${selectedId === icon.id ? 'is-selected' : ''}`} title={`${icon.exportName} · ${iconLabel(icon, language)}`} aria-label={`${icon.exportName} · ${iconLabel(icon, language)}`} aria-pressed={selectedId === icon.id} aria-haspopup={compact ? 'dialog' : undefined} onClick={() => selectIcon(icon)}>
-          <MaterialRipple />{selectedId === icon.id && density !== 'compact' && <span className="selection-mark"><Glyph name="check" size={13} /></span>}
+        {results.length ? <div className="icon-grid" data-density={density} aria-label={t.resultGrid}>{results.map(icon => <button type="button" key={icon.exportName} className={`icon-card ${selectedName === icon.exportName ? 'is-selected' : ''}`} title={`${icon.exportName} · ${iconLabel(icon, language)}`} aria-label={`${icon.exportName} · ${iconLabel(icon, language)}`} aria-pressed={selectedName === icon.exportName} aria-haspopup={compact ? 'dialog' : undefined} onClick={() => selectIcon(icon)}>
+          <MaterialRipple />{selectedName === icon.exportName && density !== 'compact' && <span className="selection-mark"><Glyph name="check" size={13} /></span>}
           <span className="card-preview"><Icon path={icon.path} size={`${size}px`} aria-hidden="true" /></span>
           {density !== 'compact' && <><span className="card-name" title={iconSlug(icon.exportName)}>{iconSlug(icon.exportName)}</span>{language === 'zh' && <span className="card-label">{icon.label.zh}</span>}</>}
         </button>)}</div> : <div className="empty-state"><div className="empty-symbol"><Glyph name="search" size={32} /></div><h2>{t.noResults}</h2><Button color="tonal" onClick={() => { setQuery(''); setSourceFilter('all'); }}>{t.showAll}</Button></div>}
@@ -186,7 +185,7 @@ function Inspector({ icon, language, onCopy, onExportError, onClose }: { icon: I
   const previewRef = useRef<HTMLDivElement>(null);
   const formats = ['React', 'Path', 'SVG'];
   const code = tab === 0 ? `import Icon from '@mdi/react';\nimport { ${icon.exportName} }\n  from '${catalog.packageName}';\n\n<Icon path={${icon.exportName}} size={1} />` : tab === 1 ? icon.path : svgMarkup(icon.path);
-  return <ScrollSurface header={<div className="inspector-top"><span>{t.details}</span><div><IconButton aria-label={t.copyLink} onClick={() => { const params = new URLSearchParams(); params.set('icon', icon.id); void onCopy(`${location.origin}${location.pathname}${location.search}#${params}`); }}><Glyph name="link" size={20} /></IconButton>{onClose && <IconButton data-dialog-close aria-label={t.closeDetails} onClick={onClose}><Glyph name="close" /></IconButton>}</div></div>}>
+  return <ScrollSurface header={<div className="inspector-top"><span>{t.details}</span><div><IconButton aria-label={t.copyLink} onClick={() => { const params = new URLSearchParams({ icon: icon.exportName }); void onCopy(`${location.origin}${location.pathname}${location.search}#${params}`); }}><Glyph name="link" size={20} /></IconButton>{onClose && <IconButton data-dialog-close aria-label={t.closeDetails} onClick={onClose}><Glyph name="close" /></IconButton>}</div></div>}>
     <div className="detail-content">
     <div className="detail-preview-section">
     <IconPreview path={icon.path} size={previewSize} color={color} elementRef={previewRef} />
@@ -210,8 +209,8 @@ function Inspector({ icon, language, onCopy, onExportError, onClose }: { icon: I
     <details className="detail-disclosure provenance"><summary>{t.provenance}<Glyph name="chevron" size={18} /></summary>
       <div className="provenance-content">
       {icon.source.kind === 'mdi-alias' ? <><a href={`https://pictogrammers.com/library/mdi/icon/${icon.source.mdiName}/`} target="_blank" rel="noreferrer">{icon.source.mdiExport} <Glyph name="external" size={13} /></a><p>{[icon.source.author, icon.source.version, icon.source.license].filter(Boolean).join(' · ')}</p></>
-        : icon.source.kind === 'original' ? <><p>{t.originalSource}</p><p>{[icon.source.author, icon.source.license ?? t.licenseUnavailable].filter(Boolean).join(' · ')}</p></>
-        : icon.source.kind === 'game-derived' ? <><p>{icon.source.adaptation === 'redrawn' ? t.gameRedrawn : t.gameProcessed}</p><p>{[icon.source.author, icon.source.license ?? t.licenseUnavailable].filter(Boolean).join(' · ')}</p></>
+        : icon.source.kind === 'original' ? <><p>{t.originalSource}</p><p>{[icon.source.author, sourceLicense(icon.source)].filter(Boolean).join(' · ')}</p></>
+        : icon.source.kind === 'game-derived' ? <><p>{icon.source.adaptation === 'redrawn' ? t.gameRedrawn : t.gameProcessed}</p><p>{[icon.source.author, t.projectContributionLicense(sourceLicense(icon.source))].filter(Boolean).join(' · ')}</p></>
         : icon.source.kind === 'mdi-derived' ? <><p>{icon.source.url ? <a href={icon.source.url} target="_blank" rel="noreferrer">{t.derivedFromMdi(icon.source.mdiName!)} <Glyph name="external" size={13} /></a> : icon.source.mdiName ? t.derivedFromMdi(icon.source.mdiName) : t.mdiDerivative}</p>{icon.source.changes && icon.source.changes !== `Modified from MDI ${icon.source.mdiName} for SCMDI.` && (language === 'zh' || !/[\u3400-\u9fff]/.test(icon.source.changes)) && <p>{icon.source.changes}</p>}<p>{[icon.source.author, icon.source.version, icon.source.license ?? t.licenseUnavailable].filter(Boolean).join(' · ')}</p></> : <p>{t.sourceUnavailable}</p>}
       {icon.source.referenceVersion && <p>{icon.source.referenceVersionEvidence ? <a href={icon.source.referenceVersionEvidence} target="_blank" rel="noreferrer">{t.mdiReferenceVersion(icon.source.referenceVersion)} <Glyph name="external" size={13} /></a> : t.mdiReferenceVersion(icon.source.referenceVersion)}</p>}
       {(icon.source.additionalSources ?? []).map((source, index) => <div className="additional-source" key={`${source.mdiName}-${index}`}>
@@ -220,7 +219,7 @@ function Inspector({ icon, language, onCopy, onExportError, onClose }: { icon: I
         <p>{[source.author, source.version, source.license ?? t.licenseUnavailable].filter(Boolean).join(' · ')}</p>
         {source.referenceVersion && <p>{source.referenceVersionEvidence ? <a href={source.referenceVersionEvidence} target="_blank" rel="noreferrer">{t.mdiReferenceVersion(source.referenceVersion)} <Glyph name="external" size={13} /></a> : t.mdiReferenceVersion(source.referenceVersion)}</p>}
       </div>)}
-      {icon.source.repository && icon.source.commit && <a href={`${icon.source.repository}/blob/${icon.source.commit}/${icon.source.file}`} target="_blank" rel="noreferrer">{t.sourceFile} <Glyph name="external" size={13} /></a>}
+      {icon.source.repository && icon.source.commit && icon.source.file && <a href={`${icon.source.repository}/blob/${icon.source.commit}/${icon.source.file}`} target="_blank" rel="noreferrer">{t.sourceFile} <Glyph name="external" size={13} /></a>}
       </div>
     </details>
     </div>

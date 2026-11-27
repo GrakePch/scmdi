@@ -25,9 +25,9 @@ npm install @grakepch/scmdi @mdi/react
 
 ```tsx
 import Icon from '@mdi/react';
-import { scmdiBrake } from '@grakepch/scmdi';
+import { scmdiShip } from '@grakepch/scmdi';
 
-<Icon path={scmdiBrake} size={1} />;
+<Icon path={scmdiShip} size={1} />;
 ```
 
 主入口导出 SVG path 字符串，无运行时依赖，提供 ESM、CommonJS 和 TypeScript 声明。逐图标署名和修改声明附在路径常量旁，完整图标信息可在网站目录查看。
@@ -49,10 +49,10 @@ npm test
 npm run build
 ```
 
-应用代码位于 `apps/catalog/`，图标源数据位于 `icons/catalog.json`，路径包位于 `packages/js/`。维护者使用 `npm run check:release` 校验发布条件。
+应用代码位于 `apps/catalog/`，图标源数据位于 `icons/catalog.json`，路径包位于 `packages/js/`。
 
 ## 许可与署名
 
-SCMDI 项目代码及图标采用 [Apache-2.0](LICENSE)，保留各自来源、版权及修改声明。网站依赖和字体保留各自的许可证，详见 [完整许可与署名](THIRD_PARTY_NOTICES.md)。图标详情提供相应的来源记录。
+你可以按 [Apache-2.0](LICENSE) 使用 SCMDI 的代码、原创图稿和自有改动。打开[图标库](https://scmdi.grakepch.com)中的任一图标，即可查看来源、署名和修改说明。第三方素材、依赖和字体沿用各自的许可，详见 [完整许可与署名](THIRD_PARTY_NOTICES.md)。
 
 本项目许可不改变 Star Citizen 原始游戏素材及商标的上游权利。

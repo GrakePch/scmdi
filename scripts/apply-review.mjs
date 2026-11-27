@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { applyReviewPatch } from '../apps/catalog/src/library.mjs';
+import { applyReviewPatch } from './catalog-review.mjs';
 import { validateCatalog } from './validation.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));

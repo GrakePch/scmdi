@@ -14,9 +14,9 @@ npm install @grakepch/scmdi @mdi/react
 
 ```tsx
 import Icon from '@mdi/react';
-import { scmdiBrake } from '@grakepch/scmdi';
+import { scmdiShip } from '@grakepch/scmdi';
 
-<Icon path={scmdiBrake} size={1} />;
+<Icon path={scmdiShip} size={1} />;
 ```
 
 `@grakepch/scmdi` exports SVG path strings as named ESM and CommonJS exports, includes TypeScript declarations, and has no runtime dependencies. Each path export carries its applicable attribution and modification notices.
@@ -46,10 +46,10 @@ npm test
 npm run build
 ```
 
-The catalog app lives in `apps/catalog/`, the icon data in `icons/catalog.json`, and the npm package in `packages/js/`. Run `npm run check:release` to validate the icon records before publishing.
+The catalog app lives in `apps/catalog/`, the icon data in `icons/catalog.json`, and the npm package in `packages/js/`.
 
 ## License and attribution
 
-SCMDI code and catalog icons are licensed under Apache 2.0. The catalog lists the sources for each icon. Dependencies and fonts retain their own licenses. See the [license](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).
+You can use SCMDI’s code, original artwork, and its own modifications under [Apache-2.0](LICENSE). Open an icon in the [catalog](https://scmdi.grakepch.com) to see its sources, credits, and modification notes. Third-party materials, dependencies, and fonts retain their own licenses. See the [third-party notices](THIRD_PARTY_NOTICES.md).
 
 SCMDI is an independent community project, unaffiliated with and without endorsement from Cloud Imperium, Google, or Pictogrammers. Rights to the original Star Citizen game assets and trademarks remain with their respective owners.

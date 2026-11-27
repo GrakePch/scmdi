@@ -1,5 +1,6 @@
 import fs from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { sourceLicense } from '../apps/catalog/src/library.mjs';
 import { validateCatalog } from './validation.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -31,10 +32,10 @@ for (const icon of catalog.icons) {
     : icon.source.kind === 'mdi-derived'
       ? `// ${mdiModificationNotice(icon.source)}`
       : icon.source.kind === 'game-derived'
-        ? `// ${icon.id}: ${icon.source.changes} Reference: ${icon.source.reference}. License: ${icon.source.license ?? 'not specified'}.`
+        ? `// ${icon.exportName}: ${icon.source.changes} Reference: ${icon.source.reference}. SCMDI contributions: ${sourceLicense(icon.source)}.`
       : icon.source.kind === 'original'
-        ? `// ${icon.id}: original artwork.${icon.source.author ? ` ${icon.source.author}.` : ''} License: ${icon.source.license ?? 'not specified'}.`
-        : `// ${icon.id}: see the catalog for source and license information.`;
+        ? `// ${icon.exportName}: original artwork.${icon.source.author ? ` ${icon.source.author}.` : ''} License: ${sourceLicense(icon.source)}.`
+        : `// ${icon.exportName}: see the catalog for source and license information.`;
   const additionalComments = (icon.source.additionalSources ?? []).map(source => `// Additional source: ${mdiModificationNotice(source)}`);
   esm.push(comment, ...additionalComments, `export const ${icon.exportName} = ${canonical ?? JSON.stringify(icon.path)};`);
   cjs.push(comment, ...additionalComments, `exports.${icon.exportName} = ${canonical ? `exports.${canonical}` : JSON.stringify(icon.path)};`);

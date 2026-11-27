@@ -53,6 +53,15 @@ export function sourceGroups(icon) {
   return [...groups];
 }
 
+export const projectArtworkLicense = 'Apache-2.0';
+
+export function sourceLicense(source) {
+  if (source.kind === 'original' || source.kind === 'game-derived') {
+    return source.license ?? projectArtworkLicense;
+  }
+  return source.license;
+}
+
 export function filterIcons(icons, { query = '', category = 'all', source = 'all', origin = 'all', status = 'all' } = {}) {
   return icons.filter(icon => (category === 'all' || icon.category === category) && (source === 'all' || icon.source.kind === source) && (origin === 'all' || sourceGroups(icon).includes(origin)) && (status === 'all' || icon.naming.status === status))
     .map(icon => ({ icon, score: searchScore(icon, query) }))
@@ -69,22 +78,24 @@ export function validateNamingEdit(edit) {
 
 export function overlayEdits(icons, edits) {
   return icons.map(icon => {
-    const edit = edits[icon.id];
-    if (!edit) return icon;
-    return { ...icon, exportName: edit.exportName, naming: { ...icon.naming, status: edit.status, candidates: edit.candidates, notes: edit.notes } };
+    const aliasOf = edits[icon.aliasOf]?.exportName ?? icon.aliasOf;
+    const entry = aliasOf === icon.aliasOf ? icon : { ...icon, aliasOf };
+    const edit = edits[icon.exportName];
+    if (!edit) return entry;
+    return { ...entry, exportName: edit.exportName, naming: { ...icon.naming, status: edit.status, candidates: edit.candidates, notes: edit.notes } };
   });
 }
 
-export function reconcileReviewEdits(icons, edits, appliedIds = []) {
-  const applied = new Set(appliedIds);
-  const byId = new Map(icons.map(icon => [icon.id, icon]));
-  return Object.fromEntries(Object.entries(edits).filter(([id, edit]) => {
-    const icon = byId.get(id);
+export function reconcileReviewEdits(icons, edits, appliedNames = []) {
+  const applied = new Set(appliedNames);
+  const byName = new Map(icons.map(icon => [icon.exportName, icon]));
+  return Object.fromEntries(Object.entries(edits).filter(([name, edit]) => {
+    const icon = byName.get(name);
     if (!icon) return false;
     return edit.exportName !== icon.exportName
       || JSON.stringify(edit.candidates) !== JSON.stringify(icon.naming.candidates)
       || edit.notes !== icon.naming.notes
-      || (!applied.has(id) && edit.status !== icon.naming.status);
+      || (!applied.has(name) && edit.status !== icon.naming.status);
   }));
 }
 
@@ -94,22 +105,6 @@ export function assertUniqueNames(icons) {
     if (names.has(name)) throw new Error(`导出名称重复：${name}`);
     names.add(name);
   }
-}
-
-export function applyReviewPatch(catalog, patch) {
-  if (!patch || patch.schemaVersion !== 1 || patch.baseRevision !== catalog.revision || !Array.isArray(patch.changes)) throw new Error('审阅文件与当前图标源版本不匹配。请重新导出。');
-  const edits = {};
-  const seen = new Set();
-  for (const change of patch.changes) {
-    const icon = catalog.icons.find(item => item.id === change.id);
-    if (!icon || seen.has(change.id) || icon.exportName !== change.baseExportName) throw new Error(`图标不存在、重复或已被修改：${change.id}`);
-    validateNamingEdit(change);
-    seen.add(change.id);
-    edits[change.id] = change;
-  }
-  const icons = overlayEdits(catalog.icons, edits);
-  assertUniqueNames(icons);
-  return { ...catalog, icons, revision: patch.changes.length ? `${catalog.revision.split('+review-')[0]}+review-${Date.now()}` : catalog.revision };
 }
 
 export function svgMarkup(path) {
