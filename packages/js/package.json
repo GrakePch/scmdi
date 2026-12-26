@@ -1,7 +1,7 @@
 {
   "name": "@grakepch/scmdi",
-  "version": "0.1.1",
-  "description": "Star Citizen SVG icon paths compatible with @mdi/react, with source attribution and modification notices.",
+  "version": "0.1.2",
+  "description": "A community-made Star Citizen extension to Material Design Icons, with icons for ship components, targeting, power management, and more.",
   "homepage": "https://scmdi.grakepch.com",
   "type": "module",
   "license": "Apache-2.0",

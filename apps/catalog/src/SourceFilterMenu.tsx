@@ -3,12 +3,12 @@ import { createComponent, type EventName } from '@lit/react';
 import { MdMenu, FocusState, type CloseMenuEvent } from '@material/web/menu/menu.js';
 import { MdMenuItem } from '@material/web/menu/menu-item.js';
 import { Button, Glyph } from './material';
+import { sourceFilters } from './library.mjs';
+import type { SourceFilter } from './types';
 import './source-filter.css';
 
 const Menu = createComponent({ react: React, tagName: 'md-menu', elementClass: MdMenu, events: { onOpening: 'opening' as EventName<Event>, onClosed: 'closed' as EventName<Event> } });
 const MenuItem = createComponent({ react: React, tagName: 'md-menu-item', elementClass: MdMenuItem, events: { onCloseMenu: 'close-menu' as EventName<CloseMenuEvent> } });
-export type SourceFilter = 'all' | 'original' | 'mdi-alias' | 'mdi-derived' | 'game';
-const options: SourceFilter[] = ['all', 'original', 'mdi-alias', 'mdi-derived', 'game'];
 
 export default function SourceFilterMenu({ value, onChange, counts, labels, label, currentLabel, countLabel, locale }: {
   value: SourceFilter;
@@ -42,7 +42,7 @@ export default function SourceFilterMenu({ value, onChange, counts, labels, labe
     </Button>
     <Menu ref={menuRef} id={`${id}-menu`} anchor={id} positioning="popover" anchorCorner="end-end" menuCorner="start-end" yOffset={6}
       role="menu" aria-label={label} onOpening={() => setOpen(true)} onClosed={() => setOpen(false)}>
-      {options.map(option => <MenuItem key={option} type="button" data-source={option} data-selected={value === option}
+      {sourceFilters.map(option => <MenuItem key={option} type="button" data-source={option} data-selected={value === option}
         aria-label={`${labels[option]}, ${countLabel(counts[option])}${value === option ? `, ${currentLabel}` : ''}`}
         onCloseMenu={event => {
           const reason = event.detail.reason;

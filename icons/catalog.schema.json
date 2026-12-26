@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SCMDI catalog.json v3",
+  "description": "构建时另查导出名唯一性、别名引用、SVG 路径、MDI 上游和发布审核状态。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "icons"],
+  "properties": {
+    "schemaVersion": { "const": 3 },
+    "icons": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/icon" }
+    }
+  },
+  "$defs": {
+    "exportName": { "type": "string", "pattern": "^scmdi[A-Z][A-Za-z0-9]*$" },
+    "text": { "type": "string", "pattern": "\\S" },
+    "icon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["exportName", "label"],
+      "properties": {
+        "exportName": { "$ref": "#/$defs/exportName" },
+        "label": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["en", "zh"],
+          "properties": {
+            "en": { "$ref": "#/$defs/text" },
+            "zh": { "$ref": "#/$defs/text" }
+          }
+        },
+        "tags": {
+          "description": "补充搜索词，无需补充时省略。",
+          "type": "array",
+          "uniqueItems": true,
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/text" }
+        },
+        "path": {
+          "description": "SVG path 的 d 属性。",
+          "type": "string",
+          "pattern": "^[Mm][MmZzLlHhVvCcSsQqTtAaEe0-9+.,\\s-]+$"
+        },
+        "aliasOf": {
+          "description": "引用另一条主图标的 exportName，继承其 path、source 和 mdi。",
+          "$ref": "#/$defs/exportName"
+        },
+        "source": { "enum": ["original", "game-inspired", "mdi-original", "mdi-modified"] },
+        "mdi": {
+          "description": "上游 MDI 的 kebab-case 名称。与 game-inspired 共用时表示含改绘的 MDI 元素。",
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "reviewed": {
+          "description": "命名与来源均已确认。省略或为 false 时不可发布，别名独立审核。",
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "oneOf": [
+        {
+          "required": ["path", "source"],
+          "not": { "required": ["aliasOf"] },
+          "oneOf": [
+            { "properties": { "source": { "const": "original" } }, "not": { "required": ["mdi"] } },
+            { "properties": { "source": { "const": "game-inspired" } } },
+            { "properties": { "source": { "enum": ["mdi-original", "mdi-modified"] } }, "required": ["mdi"] }
+          ]
+        },
+        {
+          "required": ["aliasOf"],
+          "properties": { "path": false, "source": false, "mdi": false }
+        }
+      ]
+    }
+  }
+}

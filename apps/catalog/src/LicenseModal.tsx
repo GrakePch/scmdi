@@ -40,7 +40,7 @@ export default function LicenseModal({ language, onClose }: { language: Language
         <div className="license-section-heading"><h3 id="license-community-heading">{t.communityAndTrademarks}</h3></div>
         {notice.text.split('\n\n').map(paragraph => <p key={paragraph}>{paragraph}</p>)}
         <p>{t.otherAffiliations}</p>
-        <p>{t.gameRightsNotice}</p>
+        <p>{t.trademarkNotice}</p>
         <div className="license-community-links">{notice.links.map(link => <a key={link.href} href={link.href} target="_blank" rel="noreferrer">{link.label} <Glyph name="external" size={12} /></a>)}</div>
       </section>
     </div>

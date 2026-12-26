@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SCMDI actions.json",
+  "description": "游戏动作 ID 到 exportName 的映射。构建时另查目标图标是否存在。",
+  "type": "object",
+  "propertyNames": { "pattern": "\\S" },
+  "additionalProperties": { "type": "string", "pattern": "^scmdi[A-Z][A-Za-z0-9]*$" }
+}

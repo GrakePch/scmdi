@@ -10,10 +10,10 @@ https://www.apache.org/licenses/LICENSE-2.0
 ## 2. Icon artwork
 
 SCMDI licenses its original artwork and its own modifications under Apache-2.0.
-The catalog includes original artwork, unmodified
-Material Design Icons (MDI), modified MDI artwork, and adaptations using
-Star Citizen in-game assets as reference. The catalog details and the comments
-next to each package export identify its sources, attribution and modifications.
+The catalog includes original artwork, unmodified Material Design Icons (MDI),
+modified MDI artwork, and game-inspired artwork. The catalog details and the
+comments next to each package export identify its sources and modifications.
+Material Design Icons are credited to Pictogrammers and its contributors.
 
 MDI artwork retains its upstream Apache-2.0 license. Applicable upstream
 copyright and attribution notices remain with their respective components.
@@ -73,8 +73,7 @@ endorsed by the Cloud Imperium group of companies. Third-party content is owned
 by its respective rights holders. The project is not affiliated with or endorsed
 by Google or Pictogrammers.
 
-The project license does not relicense original Star Citizen game assets or
-trademarks. Those upstream rights remain with their respective owners.
+Third-party names and trademarks belong to their respective owners.
 
 Star Citizen official website: https://robertsspaceindustries.com/
 RSI fan-site guidelines: https://support.robertsspaceindustries.com/hc/en-us/articles/360006895793-Star-Citizen-Fankit-and-Fandom-FAQ

@@ -15,3 +15,6 @@ npm-token*.txt
 !.env.example
 apps/catalog/public/favicon.svg
 apps/catalog/public/THIRD_PARTY_NOTICES.txt
+# Copied from the repository root by build:package and prepack.
+/packages/js/LICENSE
+/packages/js/THIRD_PARTY_NOTICES.md
