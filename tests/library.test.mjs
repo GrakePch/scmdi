@@ -18,6 +18,25 @@ test('search resolves SC semantics, Chinese labels, upstream MDI names, and acti
   assert.equal(filterIcons(icons, { query: brake.exportName })[0], brake);
 });
 
+test('telemetry warning codes find the corresponding icons', () => {
+  for (const [query, name] of [
+    ['PWR', 'scmdiPowerPlantAlert'],
+    ['WPN', 'scmdiWeaponsAlert'],
+    ['THR', 'scmdiThrustersAlert'],
+    ['SHLD', 'scmdiShieldsAlert'],
+    ['COOL', 'scmdiCoolerAlert'],
+    ['QDRV', 'scmdiQuantumDriveAlert'],
+    ['RADR', 'scmdiRadarAlert'],
+    ['PROX', 'scmdiProximityAlert'],
+    ['HIT', 'scmdiProjectileHitAlert'],
+    ['MISL', 'scmdiMissileAlert'],
+  ]) {
+    // THR and COOL also match the names of the standard system icons.
+    const alerts = filterIcons(icons, { query }).filter(icon => icon.exportName.endsWith('Alert'));
+    assert.deepEqual(alerts.map(icon => icon.exportName), [name], query);
+  }
+});
+
 test('search supports multiple terms and one-character spelling mistakes', () => {
   assert.ok(filterIcons(icons, { query: 'brak' }).includes(brake));
   assert.ok(filterIcons(icons, { query: 'space brake' }).includes(brake));
@@ -38,10 +57,10 @@ test('source filters include mixed artwork in both groups without duplicating re
   const mdiOriginal = filterIcons(icons, { source: 'mdi-original' });
   const mdiModified = filterIcons(icons, { source: 'mdi-modified' });
   const game = filterIcons(icons, { source: 'game-inspired' });
-  assert.equal(original.length, 49);
+  assert.equal(original.length, 51);
   assert.equal(mdiOriginal.length, 6);
-  assert.equal(mdiModified.length, 33);
-  assert.equal(game.length, 88);
+  assert.equal(mdiModified.length, 34);
+  assert.equal(game.length, 96);
   assert.ok(mdiOriginal.every(icon => icon.source === 'mdi-original'));
   assert.ok(mdiModified.some(icon => icon.source === 'mdi-modified'));
   assert.ok(mdiModified.includes(manned));
