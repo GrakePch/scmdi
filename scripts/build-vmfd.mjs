@@ -16,17 +16,17 @@ const files = { 'vmfd.json': strToU8(JSON.stringify(manifest, null, 2)) };
 const notices = [await read('LICENSE'), await read('THIRD_PARTY_NOTICES.md'), 'SCMDI icon sources'];
 // Archive order drives the Share preview (first row) and Marketplace grid (all four rows).
 const previewOrder = [
-  'power-plant', 'weapons', 'shields', 'ship-decoy',
-  'quantum-travel', 'landing-gear-down', 'vtol', 'turret-remote',
+  'power-plant', 'weapons', 'shields', 'thrusters',
+  'cooler', 'quantum-drive', 'radar', 'turret',
 
-  'power-plant-power-up', 'weapons-power-down', 'shields-power-up', 'thrusters-power-down',
-  'cooler-power-up', 'signal-cross-section', 'signal-infrared', 'signal-electromagnetic',
+  'vtol', 'decouple', 'landing-gear-down', 'landing-gear-up',
+  'ship-lock', 'ship-unlock', 'ship-decoy', 'ship-noise-field',
 
-  'target-under-reticle', 'target-cycle-in-view-forward', 'target-cycle-pinned-back', 'target-cycle-attacker-forward',
-  'target-cycle-hostile-back', 'target-cycle-friendly-forward', 'target-cycle-all-reset', 'target-cycle-subitem-forward',
+  'power-plant-alert', 'weapons-alert', 'shields-alert', 'thrusters-alert',
+  'cooler-alert', 'quantum-drive-alert', 'radar-alert', 'proximity-alert',
 
-  'damage-energy', 'damage-distortion', 'damage-deflection-physical', 'damage-deflection-energy',
-  'damage-deflection-distortion', 'damage-resistance-physical', 'damage-resistance-energy', 'damage-resistance-distortion',
+  'signal-cross-section', 'signal-infrared', 'signal-electromagnetic', 'damage-resistance-physical',
+  'damage-resistance-energy', 'damage-resistance-distortion', 'projectile-hit-alert', 'missile-alert',
 ];
 const remaining = new Map(icons.map(icon => [icon.name, icon]));
 const preview = previewOrder.map(name => {
