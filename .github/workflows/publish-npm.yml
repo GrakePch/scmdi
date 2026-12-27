@@ -17,7 +17,7 @@ jobs:
   build:
     if: github.event.release.prerelease == false && github.event.release.draft == false
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     permissions:
       contents: read
     steps:
@@ -31,13 +31,17 @@ jobs:
           node-version: '24'
           package-manager-cache: false
 
-      - name: Check stable release tag against the npm package
+      - name: Check stable release tag against both packages
         run: |
           node <<'NODE'
           const { name, version } = require('./packages/js/package.json');
           const tag = process.env.RELEASE_TAG;
           if (name !== '@grakepch/scmdi' || !/^\d+\.\d+\.\d+$/.test(version) || tag !== 'v' + version) {
             throw new Error(`Expected a stable @grakepch/scmdi release tagged v${version}, got ${name} at ${tag}`);
+          }
+          const spec = require('node:fs').readFileSync('packages/flutter/pubspec.yaml', 'utf8');
+          if (!/^name: scmdi$/m.test(spec) || spec.match(/^version: (.+)$/m)?.[1] !== version) {
+            throw new Error('Expected Flutter package scmdi at ' + version);
           }
           NODE
 
@@ -48,6 +52,25 @@ jobs:
           npm test
           npm run check:release
           npm run build
+
+      - name: Verify the checked-in Flutter font, bindings and notices
+        run: |
+          python3 -m venv "$RUNNER_TEMP/font-tools"
+          export PYTHON="$RUNNER_TEMP/font-tools/bin/python"
+          "$PYTHON" -m pip install -r scripts/requirements-flutter.txt
+          npm run check:flutter
+
+      - uses: flutter-actions/setup-flutter@0e3ac53a5126c46be01612423cf26b5d59018adc
+        with:
+          channel: stable
+
+      - name: Test and validate the Flutter package before publishing either package
+        working-directory: packages/flutter
+        run: |
+          flutter pub get
+          flutter analyze --no-pub
+          flutter test --no-pub
+          flutter pub publish --dry-run
 
       - name: Collect release files
         run: |
@@ -92,6 +115,7 @@ jobs:
           fi
 
   publish:
+    name: Publish to npm
     needs: attach
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -111,3 +135,28 @@ jobs:
 
       - name: Publish the checked tarball via npm Trusted Publishing
         run: npm publish "./grakepch-scmdi-${RELEASE_TAG#v}.tgz" --access public
+
+  dispatch-pub:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      actions: write
+    steps:
+      # pub.dev accepts a tag-based workflow_dispatch, but not a release event.
+      - name: Start the pub.dev workflow at the same tag and wait for its result
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_id=$(gh api --method POST -H 'X-GitHub-Api-Version: 2026-03-10' \
+            "repos/$GITHUB_REPOSITORY/actions/workflows/publish-pub.yml/dispatches" \
+            -f "ref=$RELEASE_TAG" -f "inputs[release_run_id]=$GITHUB_RUN_ID" --jq '.workflow_run_id')
+          [[ "$run_id" =~ ^[0-9]+$ ]]
+          echo "pub.dev workflow: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$run_id"
+          while true; do
+            result=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq '.conclusion // "pending"')
+            [[ "$result" == pending ]] || break
+            sleep 15
+          done
+          echo "pub.dev workflow concluded with $result"
+          test "$result" = success

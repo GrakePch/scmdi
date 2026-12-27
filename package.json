@@ -9,6 +9,8 @@
     "dev": "node scripts/catalog-notices.mjs && vite --config apps/catalog/vite.config.ts --host 127.0.0.1",
     "build": "npm run build:package && npm run build:catalog && npm run build:vmfd",
     "build:package": "node scripts/build-package.mjs",
+    "build:flutter": "node scripts/build-flutter.mjs",
+    "check:flutter": "node scripts/build-flutter.mjs --check",
     "build:catalog": "node scripts/catalog-notices.mjs && vite build --config apps/catalog/vite.config.ts",
     "check": "tsc --noEmit && node scripts/validate.mjs",
     "check:release": "node scripts/validate.mjs --release",

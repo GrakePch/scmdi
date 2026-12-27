@@ -32,6 +32,11 @@ import { scmdiShip } from '@grakepch/scmdi';
 
 主入口导出 SVG path 字符串，无运行时依赖，提供 ESM、CommonJS 和 TypeScript 声明。逐图标来源和修改声明附在路径常量旁，完整图标信息可在网站目录查看。
 
+## Flutter
+
+[Flutter 包](packages/flutter) 提供同一套图标的 `IconData` 静态常量。导入
+`package:scmdi/scmdi.dart` 后即可使用 `const Icon(Scmdi.ship)`。包内已声明字体。
+
 ## 本地开发
 
 需要 Node.js 22.12+ 与 npm。
@@ -54,11 +59,33 @@ npm run build
 
 确认导出名和全部图稿来源后，设置 `reviewed: true`。任一项变化时清除审核标记。`npm run check:release` 会检查所有图标，包括别名。重命名导出时，同步更新 `icons/catalog.json` 中引用该名称的 `aliasOf` 和 `icons/actions.json` 中对应的映射值。
 
+### 更新 Flutter 包
+
+图标、署名或 npm 版本变化后，在仓库根目录重新生成 Flutter 包。这个独立构建步骤使用 Python 3.10+ 和 FontTools，可通过环境变量 `PYTHON` 指定解释器。
+
+```sh
+python -m pip install -r scripts/requirements-flutter.txt
+npm run build:flutter
+npm run check:flutter
+cd packages/flutter
+flutter pub get
+flutter analyze
+flutter test
+```
+
+生成器会检查图标审核状态，从 `packages/js/package.json` 读取版本号。请保留 [`icons/flutter-codepoints.json`](icons/flutter-codepoints.json) 中已有的编码。导出名变更时同步修改键名，删除图标时保留原编码。新字形自动追加编码，别名与目标图标共用字形。`npm run check:flutter` 在内存中重新生成并比对文件。
+
 ## 发布版本
 
-在 GitHub 发布正式 Release 时，[发布工作流](.github/workflows/publish-npm.yml) 会检查标签是否与 `packages/js/package.json` 中的版本一致，例如 `v0.1.2`。日常推送、单独推送标签、保存草稿和发布预发布版均不会发布 npm 包。
+发布 GitHub 正式 Release 时，使用与两个包版本一致的标签，例如 `v0.1.4`。标签对应的提交应包含 Flutter 生成文件和两个工作流。[发布工作流](.github/workflows/publish-npm.yml) 检查两个包，附加 `scmdi.vmfd`，发布 npm 包，再用同一标签启动 [pub.dev 工作流](.github/workflows/publish-pub.yml) 并等待结果。日常推送、单独推送标签、保存草稿和预发布均不会触发这套流程。
 
-工作流会检查标签对应的代码，将 `scmdi.vmfd` 附加到 Release，再通过 [npm Trusted Publishing](https://docs.npmjs.com/trusted-publishers/) 发布已检查的 npm 包。在 npm 包设置中选择 GitHub Actions，指定仓库 `GrakePch/scmdi` 和工作流文件 `publish-npm.yml`，环境名留空，允许直接执行 `npm publish`。
+首次使用时，为 `GrakePch/scmdi` 完成以下设置。
+
+- 在 [npm Trusted Publishing](https://docs.npmjs.com/trusted-publishers/) 中指定 `publish-npm.yml`，环境名留空，允许直接执行 `npm publish`。
+- 首次手动发布 Flutter 包后，在 [pub.dev 包管理页](https://pub.dev/packages/scmdi/admin) 启用 GitHub Actions，标签模式填 `v{{version}}`，只启用 `workflow_dispatch`，要求使用 `pub.dev` 环境。
+- 在 GitHub 创建 `pub.dev` 环境，限制为仅允许版本标签部署。默认分支也要包含 `publish-pub.yml` 才能调度。
+
+如果 npm 已成功而 pub.dev 失败，可在原发布记录中仅重试失败的 `dispatch-pub` 任务。若等待超时，先查看日志链接中的子工作流结果，已发布的版本无法覆盖。
 
 ## 许可与署名
 

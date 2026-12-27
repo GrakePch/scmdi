@@ -21,6 +21,12 @@ import { scmdiShip } from '@grakepch/scmdi';
 
 `@grakepch/scmdi` exports SVG path strings as named ESM and CommonJS exports, includes TypeScript declarations, and has no runtime dependencies. Each path export carries its applicable attribution and modification notices.
 
+## Flutter
+
+The [Flutter package](packages/flutter) provides the same icons as static
+`IconData` constants. Use `const Icon(Scmdi.ship)` after importing
+`package:scmdi/scmdi.dart`. The package includes its font.
+
 ## Browse the catalog
 
 - Search by English or Chinese name, purpose, or in-game action ID.
@@ -51,11 +57,53 @@ The catalog app lives in `apps/catalog/` and the npm package in `packages/js/`. 
 
 Set `reviewed: true` only after confirming both the export name and all artwork sources. Clear it when either changes. `npm run check:release` checks every entry, including aliases. When renaming an export, update any `aliasOf` references in `icons/catalog.json` and matching values in `icons/actions.json`.
 
+### Update the Flutter package
+
+After changing icons, notices or the npm version, regenerate the checked-in
+Flutter package from the repository root. This separate build uses Python 3.10+
+and FontTools. Set `PYTHON` to select an interpreter.
+
+```sh
+python -m pip install -r scripts/requirements-flutter.txt
+npm run build:flutter
+npm run check:flutter
+cd packages/flutter
+flutter pub get
+flutter analyze
+flutter test
+```
+
+The generator requires reviewed icons and reads the version from
+`packages/js/package.json`. Keep existing assignments in
+[`icons/flutter-codepoints.json`](icons/flutter-codepoints.json). Rename the key
+when renaming an export. Leave removed entries reserved. New glyphs get the next
+free code point and aliases share their target glyph. The check regenerates
+the package in memory and compares it with the files on disk.
+
 ## Publishing a release
 
-The [release workflow](.github/workflows/publish-npm.yml) runs when a stable GitHub Release is published. Use a tag matching `packages/js/package.json`, such as `v0.1.2`. Pushes, tags alone, drafts, and pre-releases do not publish to npm.
+Publish a stable GitHub Release with a tag matching both package versions,
+such as `v0.1.4`. Include the generated Flutter files and both workflows in
+the tagged commit. The [release workflow](.github/workflows/publish-npm.yml)
+checks both packages, attaches `scmdi.vmfd`, publishes to npm and dispatches
+the [pub.dev workflow](.github/workflows/publish-pub.yml) at the same tag.
+The release job waits for the result. Branch pushes, tags alone, drafts and
+pre-releases do not start this sequence.
 
-The workflow checks the tagged code, attaches `scmdi.vmfd` to the Release, then publishes the checked tarball through [npm Trusted Publishing](https://docs.npmjs.com/trusted-publishers/). Configure GitHub Actions for `GrakePch/scmdi` and `publish-npm.yml` in the npm package settings. Leave the environment blank and allow direct `npm publish`.
+Configure the following once for `GrakePch/scmdi`.
+
+- In [npm Trusted Publishing](https://docs.npmjs.com/trusted-publishers/),
+  use `publish-npm.yml`, leave the environment blank and allow direct `npm publish`.
+- After the first manual Flutter publication, enable GitHub Actions in the
+  [pub.dev package admin](https://pub.dev/packages/scmdi/admin). Set the tag
+  pattern to `v{{version}}`, enable `workflow_dispatch` only and require the
+  `pub.dev` environment.
+- Create the GitHub environment `pub.dev` and restrict deployments to version
+  tags. Keep `publish-pub.yml` on the default branch so it can be dispatched.
+
+If npm succeeded and pub.dev failed, retry just the failed `dispatch-pub`
+job in the release run. Check the linked run first if the wait timed out.
+Published versions cannot be overwritten.
 
 ## License and attribution
 

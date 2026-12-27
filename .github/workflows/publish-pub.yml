@@ -1,0 +1,55 @@
+name: Publish SCMDI to pub.dev
+run-name: Publish scmdi from ${{ github.ref_name }} to pub.dev
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_run_id:
+        description: Run ID of the SCMDI release that published this revision to npm
+        required: true
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: scmdi-pub-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - name: Verify the stable Release and its successful npm job
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_RUN_ID: ${{ inputs.release_run_id }}
+        run: |
+          [[ "$GITHUB_REF" =~ ^refs/tags/v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$RELEASE_RUN_ID" =~ ^[0-9]+$ ]]
+          repo="repos/$GITHUB_REPOSITORY"
+          tag=$(gh api "$repo/releases/tags/$GITHUB_REF_NAME" \
+            --jq 'select(.draft == false and .prerelease == false and .published_at != null) | .tag_name')
+          test "$tag" = "$GITHUB_REF_NAME"
+
+          # A manual dispatch must satisfy the same release and review gates.
+          run="$repo/actions/runs/$RELEASE_RUN_ID"
+          sha=$(gh api "$run" --jq \
+            'select(.event == "release" and (.path | split("@")[0]) == ".github/workflows/publish-npm.yml") | .head_sha')
+          test "$sha" = "$GITHUB_SHA"
+          gh api --paginate "$run/jobs?filter=all&per_page=100" \
+            --jq '.jobs[] | select(.name == "Publish to npm" and .conclusion == "success") | .head_sha' \
+            | grep -Fx "$GITHUB_SHA"
+
+  publish:
+    needs: verify
+    permissions:
+      id-token: write
+    uses: dart-lang/setup-dart/.github/workflows/publish.yml@cee4e449d4fea02e63936d7de06aebedcd436e91
+    with:
+      working-directory: packages/flutter
+      use-flutter: true
+      environment: pub.dev
