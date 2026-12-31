@@ -13,7 +13,7 @@ import { messages, useLanguage, type Language } from './i18n';
 import { communityNotice } from './community-notice';
 import rawCatalog from '../../../icons/catalog.json';
 import actions from '../../../icons/actions.json';
-import { name as packageName, license } from '../../../packages/js/package.json';
+import { name as packageName, license, version } from '../../../packages/js/package.json';
 import { dependencies } from '../../../package.json';
 import { filterIcons, mdiUrl, parseSourceFilter, resolveIcons, sourceGroups, svgMarkup } from './library.mjs';
 import type { IconRecord, SourceFilter } from './types';
@@ -145,6 +145,9 @@ export default function App() {
         <span className="brand-symbol"><Icon path={ship.path} size="25px" aria-hidden="true" /></span>
         <span>scmdi<span className="brand-dot">.</span></span>
       </a>
+      {import.meta.env.DEV
+        ? <span className="brand-version">dev</span>
+        : <a className="brand-version" href={`https://github.com/GrakePch/scmdi/releases/tag/v${version}`} target="_blank" rel="noreferrer">v{version}</a>}
       <span className="brand-caption">{t.caption}</span>
       <div className="top-actions">
         <LanguageMenu language={language} onChange={setLanguage} label={t.language} currentLabel={t.currentLanguage} />

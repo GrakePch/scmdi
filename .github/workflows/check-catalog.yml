@@ -1,4 +1,4 @@
-name: Deploy catalog
+name: Check catalog
 
 on:
   push:
@@ -8,11 +8,11 @@ permissions:
   contents: read
 
 concurrency:
-  group: scmdi-catalog-production
-  cancel-in-progress: false
+  group: scmdi-catalog-check
+  cancel-in-progress: true
 
 jobs:
-  deploy:
+  check:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -36,11 +36,3 @@ jobs:
 
       - name: Build catalog
         run: npm run build:catalog
-
-      - name: Deploy to Cloudflare Workers
-        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          wranglerVersion: '4.165.0'
-          command: deploy --config wrangler.jsonc

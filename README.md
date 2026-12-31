@@ -87,8 +87,15 @@ such as `v0.1.4`. Include the generated Flutter files and both workflows in
 the tagged commit. The [release workflow](.github/workflows/publish-npm.yml)
 checks both packages, attaches `scmdi.vmfd`, publishes to npm and dispatches
 the [pub.dev workflow](.github/workflows/publish-pub.yml) at the same tag.
-The release job waits for the result. Branch pushes, tags alone, drafts and
-pre-releases do not start this sequence.
+Once both packages have been published, the latest stable Release deploys
+the catalog built from the same tagged commit. The version link in the
+header opens that Release. If only deployment fails, retry the
+`deploy-catalog` job in the same run while the `release-catalog` artifact
+is available (up to 30 days). Older releases skip deployment on retry.
+
+Pushes to `main` only [check and build the catalog](.github/workflows/check-catalog.yml).
+Tags alone, drafts and pre-releases do not start publication or deployment.
+Use `npm run dev` to preview unreleased icons locally under the `dev` badge.
 
 Configure the following once for `GrakePch/scmdi`.
 
@@ -100,6 +107,8 @@ Configure the following once for `GrakePch/scmdi`.
   `pub.dev` environment.
 - Create the GitHub environment `pub.dev` and restrict deployments to version
   tags. Keep `publish-pub.yml` on the default branch so it can be dispatched.
+- Set the repository secrets `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`
+  for catalog deployment.
 
 If npm succeeded and pub.dev failed, retry just the failed `dispatch-pub`
 job in the release run. Check the linked run first if the wait timed out.

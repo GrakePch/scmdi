@@ -88,6 +88,15 @@ jobs:
           overwrite: true
           retention-days: 7
 
+      # Keep the tagged site available for independent deployment retries.
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-catalog
+          path: dist/catalog/
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 30
+
   attach:
     needs: build
     runs-on: ubuntu-latest
@@ -160,3 +169,52 @@ jobs:
           done
           echo "pub.dev workflow concluded with $result"
           test "$result" = success
+
+  deploy-catalog:
+    name: Deploy catalog
+    needs: dispatch-pub
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    concurrency:
+      group: scmdi-catalog-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-catalog
+          path: dist/catalog
+
+      - name: Prevent an older release retry from replacing the current site
+        id: latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ID: ${{ github.event.release.id }}
+        run: |
+          test -s dist/catalog/index.html
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.id')
+          if [[ "$latest" == "$RELEASE_ID" ]]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Skipping $RELEASE_TAG because it is no longer the latest stable release."
+          fi
+
+      - name: Deploy to Cloudflare Workers
+        if: steps.latest.outputs.deploy == 'true'
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: '4.165.0'
+          command: deploy --config wrangler.jsonc

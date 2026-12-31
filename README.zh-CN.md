@@ -77,13 +77,18 @@ flutter test
 
 ## 发布版本
 
-发布 GitHub 正式 Release 时，使用与两个包版本一致的标签，例如 `v0.1.4`。标签对应的提交应包含 Flutter 生成文件和两个工作流。[发布工作流](.github/workflows/publish-npm.yml) 检查两个包，附加 `scmdi.vmfd`，发布 npm 包，再用同一标签启动 [pub.dev 工作流](.github/workflows/publish-pub.yml) 并等待结果。日常推送、单独推送标签、保存草稿和预发布均不会触发这套流程。
+发布 GitHub 正式 Release 时，使用与两个包版本一致的标签，例如 `v0.1.4`。标签对应的提交应包含 Flutter 生成文件和两个发布工作流。[发布工作流](.github/workflows/publish-npm.yml) 检查两个包，附加 `scmdi.vmfd`，发布 npm 包，再用同一标签启动 [pub.dev 工作流](.github/workflows/publish-pub.yml) 并等待结果。
+
+两个包都发布成功后，只有最新正式 Release 会部署同一标签构建的图标网站。点击页头版本号可查看对应的 Release。如果只有网站部署失败，可在 `release-catalog` 构建产物保留期间（最长 30 天）单独重试原工作流中的 `deploy-catalog` 任务。重试旧版本时会跳过部署。
+
+推送到 `main` 只会[检查并构建网站](.github/workflows/check-catalog.yml)。单独推送标签、保存草稿和预发布均不会触发发包或部署。运行 `npm run dev` 可在本地预览未发布图标，页头会显示 `dev`。
 
 首次使用时，为 `GrakePch/scmdi` 完成以下设置。
 
 - 在 [npm Trusted Publishing](https://docs.npmjs.com/trusted-publishers/) 中指定 `publish-npm.yml`，环境名留空，允许直接执行 `npm publish`。
 - 首次手动发布 Flutter 包后，在 [pub.dev 包管理页](https://pub.dev/packages/scmdi/admin) 启用 GitHub Actions，标签模式填 `v{{version}}`，只启用 `workflow_dispatch`，要求使用 `pub.dev` 环境。
 - 在 GitHub 创建 `pub.dev` 环境，限制为仅允许版本标签部署。默认分支也要包含 `publish-pub.yml` 才能调度。
+- 在仓库 Secrets 中设置网站部署所需的 `CLOUDFLARE_ACCOUNT_ID` 和 `CLOUDFLARE_API_TOKEN`。
 
 如果 npm 已成功而 pub.dev 失败，可在原发布记录中仅重试失败的 `dispatch-pub` 任务。若等待超时，先查看日志链接中的子工作流结果，已发布的版本无法覆盖。
 
