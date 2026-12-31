@@ -1485,6 +1485,14 @@ abstract final class Scmdi {
     fontPackage: 'scmdi',
   );
 
+  /// Couple.
+  // Game-inspired artwork by SCMDI. Apache-2.0
+  static const couple = coupling;
+
+  /// Decouple.
+  // Game-inspired artwork by SCMDI. Apache-2.0
+  static const decouple = couplingOff;
+
   /// Quadrant Shields.
   // Game-inspired artwork by SCMDI. Apache-2.0
   static const shieldQuadrant = shields;

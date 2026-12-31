@@ -21,12 +21,24 @@ test('search resolves SC semantics, Chinese labels, upstream MDI names, and acti
 test('coupling and shield states use distinct artwork and retain the IFCS action', () => {
   const action = 'spaceship_movement.v_ifcs_toggle_vector_decoupling';
   assert.equal(actions[action], 'scmdiCoupling');
-  assert.equal(filterIcons(icons, { query: 'scmdiDecouple' })[0].exportName, 'scmdiCoupling');
   for (const name of ['scmdiCoupling', 'scmdiShieldBubble', 'scmdiShieldFrontBack']) {
     const on = icons.find(icon => icon.exportName === name);
     const off = icons.find(icon => icon.exportName === name + 'Off');
     assert.notEqual(on.path, off.path);
     assert.deepEqual(off.actions, []);
+  }
+});
+
+test('couple and decouple resolve to the correct flight states by name', () => {
+  for (const [query, target] of [
+    ['scmdiCouple', 'scmdiCoupling'],
+    ['scmdiDecouple', 'scmdiCouplingOff'],
+  ]) {
+    const [alias] = filterIcons(icons, { query });
+    assert.equal(alias.exportName, query);
+    assert.equal(alias.aliasOf, target);
+    assert.equal(alias.path, icons.find(icon => icon.exportName === target).path);
+    assert.deepEqual(alias.actions, []);
   }
 });
 
@@ -83,7 +95,7 @@ test('source filters include mixed artwork in both groups without duplicating re
   assert.equal(original.length, 51);
   assert.equal(mdiOriginal.length, 6);
   assert.equal(mdiModified.length, 34);
-  assert.equal(game.length, 102);
+  assert.equal(game.length, 104);
   assert.ok(mdiOriginal.every(icon => icon.source === 'mdi-original'));
   assert.ok(mdiModified.some(icon => icon.source === 'mdi-modified'));
   assert.ok(mdiModified.includes(manned));

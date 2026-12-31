@@ -7,6 +7,8 @@ void main() {
     expect(Scmdi.ship.codePoint, 0xe014);
     expect(Scmdi.coupling.codePoint, 0xe003);
     expect(Scmdi.couplingOff, isNot(Scmdi.coupling));
+    expect(Scmdi.couple, same(Scmdi.coupling));
+    expect(Scmdi.decouple, same(Scmdi.couplingOff));
     expect(Scmdi.weapons.codePoint, 0xe01b);
     expect(Scmdi.damagePhysical, same(Scmdi.weapons));
     expect(Scmdi.damageDeflectionPhysical, same(Scmdi.weaponsOff));
