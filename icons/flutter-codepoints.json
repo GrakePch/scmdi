@@ -2,7 +2,7 @@
   "scmdiAfterburner": "e000",
   "scmdiCooler": "e001",
   "scmdiCoolerAlert": "e002",
-  "scmdiDecouple": "e003",
+  "scmdiCoupling": "e003",
   "scmdiLandingGearDown": "e004",
   "scmdiLandingGearUp": "e005",
   "scmdiLights": "e006",
@@ -179,5 +179,9 @@
   "scmdiFiringModeBurst": "e0b1",
   "scmdiFiringModeSemiAuto": "e0b2",
   "scmdiCommArray": "e0b3",
-  "scmdiCave": "e0b4"
+  "scmdiCave": "e0b4",
+  "scmdiCouplingOff": "e0b5",
+  "scmdiShieldBubbleOff": "e0b6",
+  "scmdiShieldFrontBack": "e0b7",
+  "scmdiShieldFrontBackOff": "e0b8"
 }

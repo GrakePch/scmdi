@@ -5,9 +5,13 @@ import 'package:scmdi/scmdi.dart';
 void main() {
   test('keeps existing code points and shares glyphs for aliases', () {
     expect(Scmdi.ship.codePoint, 0xe014);
+    expect(Scmdi.coupling.codePoint, 0xe003);
+    expect(Scmdi.couplingOff, isNot(Scmdi.coupling));
     expect(Scmdi.weapons.codePoint, 0xe01b);
     expect(Scmdi.damagePhysical, same(Scmdi.weapons));
     expect(Scmdi.damageDeflectionPhysical, same(Scmdi.weaponsOff));
+    expect(Scmdi.shieldQuadrant, same(Scmdi.shields));
+    expect(Scmdi.shieldQuadrantOff, same(Scmdi.shieldsOff));
     expect(Scmdi.landingGearUp, isNot(Scmdi.landingGearDown));
   });
 

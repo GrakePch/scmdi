@@ -22,6 +22,11 @@ const icons: IconRecord[] = resolveIcons(rawCatalog.icons, actions);
 const initial = new URLSearchParams(location.hash.slice(1));
 const ship = icons.find(icon => icon.exportName === 'scmdiShip') ?? icons[0];
 
+function iconFromHash(params: URLSearchParams) {
+  const name = params.get('icon') ?? ship.exportName;
+  return name === 'scmdiDecouple' ? 'scmdiCoupling' : name;
+}
+
 function download(icon: IconRecord) {
   const url = URL.createObjectURL(new Blob([svgMarkup(icon.path)], { type: 'image/svg+xml' }));
   const anchor = document.createElement('a');
@@ -46,7 +51,7 @@ export default function App() {
   const { language, setLanguage, t } = useLanguage();
   const [query, setQuery] = useState(initial.get('q') ?? '');
   const [sourceFilter, setSourceFilter] = useState<SourceFilter>(() => parseSourceFilter(initial.get('source')));
-  const [selectedName, setSelectedName] = useState(initial.get('icon') ?? ship.exportName);
+  const [selectedName, setSelectedName] = useState(() => iconFromHash(initial));
   const [detailOpen, setDetailOpen] = useState(initial.has('icon'));
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
     try { return localStorage.getItem('scmdi:theme') === 'dark' ? 'dark' : 'light'; }
@@ -86,7 +91,7 @@ export default function App() {
       const params = new URLSearchParams(location.hash.slice(1));
       setQuery(params.get('q') ?? '');
       setSourceFilter(parseSourceFilter(params.get('source')));
-      setSelectedName(params.get('icon') ?? ship.exportName);
+      setSelectedName(iconFromHash(params));
       setDetailOpen(params.has('icon'));
     };
     const keydown = (event: KeyboardEvent) => {

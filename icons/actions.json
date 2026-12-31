@@ -26,7 +26,7 @@
   "spaceship_movement.v_strafe_right": "scmdiStrafeRight",
   "spaceship_movement.v_strafe_forward": "scmdiStrafeForward",
   "spaceship_movement.v_strafe_back": "scmdiStrafeBack",
-  "spaceship_movement.v_ifcs_toggle_vector_decoupling": "scmdiDecouple",
+  "spaceship_movement.v_ifcs_toggle_vector_decoupling": "scmdiCoupling",
   "spaceship_movement.v_afterburner": "scmdiAfterburner",
   "spaceship_movement.v_space_brake": "scmdiBrake",
   "spaceship_movement.v_strafe_trim_reset_long": "scmdiBrake",

@@ -19,7 +19,7 @@ const previewOrder = [
   'power-plant', 'weapons', 'shields', 'thrusters',
   'cooler', 'quantum-drive', 'radar', 'turret',
 
-  'vtol', 'decouple', 'landing-gear-down', 'landing-gear-up',
+  'vtol', 'coupling', 'landing-gear-down', 'landing-gear-up',
   'ship-lock', 'ship-unlock', 'ship-decoy', 'ship-noise-field',
 
   'power-plant-alert', 'weapons-alert', 'shields-alert', 'thrusters-alert',
@@ -36,7 +36,9 @@ const preview = previewOrder.map(name => {
   return icon;
 });
 for (const icon of [...preview, ...remaining.values()]) {
-  const { name, path } = icon;
+  // Existing VerseMFD layouts reference the original filename as the icon ID.
+  const name = icon.name === 'coupling' ? 'decouple' : icon.name;
+  const { path } = icon;
   const file = 'icons/scmdi/' + name + '.svg';
   if (!/^[a-z0-9-]{1,64}$/.test(name) || files[file]) throw new Error('Invalid or duplicate icon: ' + name);
   files[file] = strToU8('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="' + path + '"/></svg>');

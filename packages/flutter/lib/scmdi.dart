@@ -29,9 +29,9 @@ abstract final class Scmdi {
     fontPackage: 'scmdi',
   );
 
-  /// Ifcs Toggle Vector Decoupling.
+  /// Flight Coupling.
   // Game-inspired artwork by SCMDI. Apache-2.0
-  static const decouple = IconData(
+  static const coupling = IconData(
     0xe003,
     fontFamily: 'SCMDI',
     fontPackage: 'scmdi',
@@ -1452,6 +1452,46 @@ abstract final class Scmdi {
     fontFamily: 'SCMDI',
     fontPackage: 'scmdi',
   );
+
+  /// Flight Coupling Off.
+  // Game-inspired artwork by SCMDI. Apache-2.0
+  static const couplingOff = IconData(
+    0xe0b5,
+    fontFamily: 'SCMDI',
+    fontPackage: 'scmdi',
+  );
+
+  /// Shield Bubble Off.
+  // Game-inspired artwork by SCMDI. Apache-2.0
+  static const shieldBubbleOff = IconData(
+    0xe0b6,
+    fontFamily: 'SCMDI',
+    fontPackage: 'scmdi',
+  );
+
+  /// Front and Rear Shields.
+  // Game-inspired artwork by SCMDI. Apache-2.0
+  static const shieldFrontBack = IconData(
+    0xe0b7,
+    fontFamily: 'SCMDI',
+    fontPackage: 'scmdi',
+  );
+
+  /// Front and Rear Shields Off.
+  // Game-inspired artwork by SCMDI. Apache-2.0
+  static const shieldFrontBackOff = IconData(
+    0xe0b8,
+    fontFamily: 'SCMDI',
+    fontPackage: 'scmdi',
+  );
+
+  /// Quadrant Shields.
+  // Game-inspired artwork by SCMDI. Apache-2.0
+  static const shieldQuadrant = shields;
+
+  /// Quadrant Shields Off.
+  // Game-inspired artwork by SCMDI. Apache-2.0
+  static const shieldQuadrantOff = shieldsOff;
 
   /// Physical Damage.
   // Game-inspired artwork by SCMDI. Apache-2.0
