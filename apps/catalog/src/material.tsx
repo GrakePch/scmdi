@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import Icon from '@mdi/react';
-import { mdiMagnify, mdiContentCopy, mdiDownload, mdiFilePngBox, mdiCheck, mdiClose, mdiWhiteBalanceSunny, mdiWeatherNight, mdiLinkVariant, mdiPlus, mdiOpenInNew, mdiChevronDown, mdiGithub, mdiViewGrid, mdiViewModule, mdiViewComfy } from '@mdi/js';
+import { mdiMagnify, mdiContentCopy, mdiDownload, mdiFilePngBox, mdiCheck, mdiClose, mdiWhiteBalanceSunny, mdiWeatherNight, mdiLinkVariant, mdiPlus, mdiOpenInNew, mdiChevronDown, mdiGithub, mdiNpm, mdiViewGrid, mdiViewModule, mdiViewComfy } from '@mdi/js';
 import { createComponent, type EventName } from '@lit/react';
 import { MdIconButton } from '@material/web/iconbutton/icon-button.js';
 import { MdRipple } from '@material/web/ripple/ripple.js';
@@ -46,6 +46,7 @@ const glyphPaths = {
   external: mdiOpenInNew,
   chevron: mdiChevronDown,
   github: mdiGithub,
+  npm: mdiNpm,
   gridLarge: mdiViewGrid,
   gridMedium: mdiViewModule,
   gridCompact: mdiViewComfy,

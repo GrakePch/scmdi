@@ -147,6 +147,7 @@ export default function App() {
       <div className="top-actions">
         <LanguageMenu language={language} onChange={setLanguage} label={t.language} currentLabel={t.currentLanguage} />
         <IconButton aria-label={theme === 'light' ? t.darkTheme : t.lightTheme} onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}><Glyph name={theme === 'light' ? 'moon' : 'sun'} /></IconButton>
+        <a className="npm-link" href={`https://www.npmjs.com/package/${packageName}`} aria-label="npm" title="npm" target="_blank" rel="noreferrer"><Glyph name="npm" size={28} /></a>
         <a className="github-link" href="https://github.com/GrakePch/scmdi" aria-label="GitHub" target="_blank" rel="noreferrer"><Glyph name="github" size={20} /><span>GitHub</span><Glyph name="external" size={15} /></a>
       </div>
     </header>
