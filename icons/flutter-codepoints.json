@@ -183,5 +183,7 @@
   "scmdiCouplingOff": "e0b5",
   "scmdiShieldBubbleOff": "e0b6",
   "scmdiShieldFrontBack": "e0b7",
-  "scmdiShieldFrontBackOff": "e0b8"
+  "scmdiShieldFrontBackOff": "e0b8",
+  "scmdiDoorOpen": "e0b9",
+  "scmdiDoorClosed": "e0ba"
 }

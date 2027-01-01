@@ -1485,6 +1485,22 @@ abstract final class Scmdi {
     fontPackage: 'scmdi',
   );
 
+  /// Door Open.
+  // Original MDI door-sliding-open. @mdi/js 7.4.47. https://pictogrammers.com/library/mdi/icon/door-sliding-open/ Apache-2.0
+  static const doorOpen = IconData(
+    0xe0b9,
+    fontFamily: 'SCMDI',
+    fontPackage: 'scmdi',
+  );
+
+  /// Door Closed.
+  // Original MDI door-sliding. @mdi/js 7.4.47. https://pictogrammers.com/library/mdi/icon/door-sliding/ Apache-2.0
+  static const doorClosed = IconData(
+    0xe0ba,
+    fontFamily: 'SCMDI',
+    fontPackage: 'scmdi',
+  );
+
   /// Couple.
   // Game-inspired artwork by SCMDI. Apache-2.0
   static const couple = coupling;

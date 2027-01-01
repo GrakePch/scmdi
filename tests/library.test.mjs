@@ -4,7 +4,7 @@ import catalog from '../icons/catalog.json' with { type: 'json' };
 import actions from '../icons/actions.json' with { type: 'json' };
 import { filterIcons, parseSourceFilter, resolveIcons, sourceFilters, sourceGroups, svgMarkup } from '../apps/catalog/src/library.mjs';
 import { artworkNotice } from '../scripts/catalog.mjs';
-import { validateCatalog } from '../scripts/validation.mjs';
+import { upstreamPath, validateCatalog } from '../scripts/validation.mjs';
 
 const icons = resolveIcons(catalog.icons, actions);
 const brake = icons.find(icon => icon.exportName === 'scmdiBrake');
@@ -16,6 +16,18 @@ test('search resolves SC semantics, Chinese labels, upstream MDI names, and acti
     assert.ok(filterIcons(icons, { query }).includes(brake), query);
   }
   assert.equal(filterIcons(icons, { query: brake.exportName })[0], brake);
+});
+
+test('door states use the original MDI sliding door paths', () => {
+  for (const [name, mdi] of [
+    ['scmdiDoorOpen', 'door-sliding-open'],
+    ['scmdiDoorClosed', 'door-sliding'],
+  ]) {
+    const icon = icons.find(icon => icon.exportName === name);
+    assert.equal(icon.source, 'mdi-original');
+    assert.equal(icon.mdi, mdi);
+    assert.equal(icon.path, upstreamPath(mdi));
+  }
 });
 
 test('coupling and shield states use distinct artwork and retain the IFCS action', () => {
@@ -93,7 +105,7 @@ test('source filters include mixed artwork in both groups without duplicating re
   const mdiModified = filterIcons(icons, { source: 'mdi-modified' });
   const game = filterIcons(icons, { source: 'game-inspired' });
   assert.equal(original.length, 51);
-  assert.equal(mdiOriginal.length, 6);
+  assert.equal(mdiOriginal.length, 8);
   assert.equal(mdiModified.length, 34);
   assert.equal(game.length, 104);
   assert.ok(mdiOriginal.every(icon => icon.source === 'mdi-original'));
